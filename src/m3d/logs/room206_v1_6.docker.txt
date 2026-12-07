@@ -1,0 +1,1 @@
+{"world": "room206_v1", "k": "6", "result": "STOP", "success": 1, "stop_err": 0.198, "t": 229.1, "dist": 19.1, "bumps": 1, "p_door": "", "end_x": 0.087, "end_y": 10.764, "wall_s": 690, "events": "OBSTACLE cell (28,27) at (3.30,5.50) | OBSTACLE cell (42,12) at (0.30,8.30) | OBSTACLE cell (41,13) at (0.50,8.10) | EDGE left wall ended after 0.07 m"}

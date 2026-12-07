@@ -1,0 +1,5 @@
+[37;1m2026-12-07 04:39:53.489 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7000: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+[37;1m2026-12-07 04:39:53.490 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7002: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+[37;1m2026-12-07 04:39:53.490 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7003: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+[37;1m2026-12-07 04:39:53.496 [31;1m[[37;1mRTPS_TRANSPORT_SHM[31;1m Error] [37mFailed init_port fastrtps_port7025: open_and_lock_file failed[34;1m -> Function [36mopen_port_internal[m
+{"world": "room206_v0", "k": "9", "result": "STOP door", "success": 1, "stop_err": 0.059, "t": 197.9, "dist": 17.95, "bumps": 0, "p_door": "0.94", "end_x": -0.072, "end_y": 10.709, "wall_s": 576, "events": "EDGE left wall ended after 4.47 m | DOORNET run=4.47 gap=0.63 front=True legs=False P(door)=0.94 P(near door)=0.14"}

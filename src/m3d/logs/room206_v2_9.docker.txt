@@ -1,0 +1,1 @@
+{"world": "room206_v2", "k": "9", "result": "NO_RESULT", "success": 0, "stop_err": 8.761, "t": 501.8, "dist": 31.63, "bumps": 0, "p_door": "", "end_x": 6.483, "end_y": 4.841, "wall_s": 1500, "events": "OBSTACLE cell (25,40) at (5.90,4.90)"}
