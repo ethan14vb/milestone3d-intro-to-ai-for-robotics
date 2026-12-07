@@ -46,7 +46,7 @@ if [ "$MODE" = all ] || [ "$MODE" = gui ]; then
   gnome-terminal --title=launch -- docker logs -f m3d_sim
   echo "--- $(date '+%F %T') trial in $WORLD, /m3d/status:" | logged >/dev/null
   gnome-terminal --title=m3d_status -- bash -c "docker exec -e PYTHONUNBUFFERED=1 m3d_sim bash -c \
-    '$ROS ros2 topic echo /m3d/status --field data' 2>&1 | tee -a '$LOG'"
+    '$ROS ros2 topic echo /m3d/status std_msgs/msg/String --field data' 2>&1 | tee -a '$LOG'"
 
   # 3. the mission in this terminal; it exits after its STOP or TIMEOUT line
   docker exec -it m3d_sim bash -c "$ROS python3 m3d/mission.py --debug-gt --ros-args -p use_sim_time:=true"

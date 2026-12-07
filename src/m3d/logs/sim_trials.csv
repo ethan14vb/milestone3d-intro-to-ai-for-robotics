@@ -1,0 +1,2 @@
+world,k,result,success,stop_err,t,dist,bumps,p_door,end_x,end_y,wall_s,events
+room206_v1,1,STOP door,1,0.053,249.4,20.68,2,0.94,-0.059,10.701,430,"OBSTACLE cell (42,12) at (0.30,8.30) | OBSTACLE cell (41,14) at (0.70,8.10) | OBSTACLE cell (42,13) at (0.50,8.30) | EDGE left wall ended after 0.56 m | DOORNET run=0.56 gap=0.62 front=True legs=False P(door)=0.94 P(near door)=0.63"

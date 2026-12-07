@@ -70,7 +70,7 @@ EOF
     : | logged                                       # the header, before the side window appends to the record
     docker run -d --rm --init --name m3d_robot --net=host -e ROS_DOMAIN_ID="$DOMAIN" \
       -e RMW_IMPLEMENTATION=rmw_fastrtps_cpp -v "$WS:/ws" -w /ws/src/m3d "$IMG" sleep infinity >/dev/null
-    gnome-terminal --title=m3d_status -- docker exec -it m3d_robot bash -c "$ROS ros2 topic echo /m3d/status"
+    gnome-terminal --title=m3d_status -- docker exec -it m3d_robot bash -c "$ROS ros2 topic echo /m3d/status std_msgs/msg/String"
     # while your node drives: the PUBLISHER m3d_mission and the SUBSCRIPTION motion_control with the same type
     gnome-terminal --title=cmd_vel_type -- bash -c "sleep 8; docker exec -e PYTHONUNBUFFERED=1 m3d_robot bash -c \
       \"$ROS ros2 topic info /cmd_vel --verbose | grep -E 'Node name|Topic type:|Endpoint type'\" 2>&1 \
