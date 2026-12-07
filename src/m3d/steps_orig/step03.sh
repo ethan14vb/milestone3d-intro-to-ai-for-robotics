@@ -1,0 +1,40 @@
+python3 provided/examples/corridor.py | tail -1
+# step 40 true x = 8.94 estimate = 8.64 spread = 0.14 ESS = 1911.6 (the library alone)
+python3 -c "
+import sys; sys.path[:0] = ['m3d', 'provided']
+import numpy as np
+from mission import GridMap, ParticleFilter, Room206Filter
+m = GridMap('worlds/map206_labels.csv')
+r = np.random.default_rng(0)
+pf = ParticleFilter(Room206Filter(m, np.zeros_like(m.occ), (-0.075, 10.65)),
+{'x': r.uniform(0.2, 0.7, 1000), 'y': r.uniform(8.6, 9.6, 1000), 'b': np.zeros(1000)}, rng=r)
+print('before', np.round(pf.mean('x', 'y'), 3), round(pf.spread('x', 'y'), 3))
+# heading north, the west wall 0.33 m from the center
+pf.update(('range', 'L', 0.33, np.pi / 2))
+print('range ', np.round(pf.mean('x', 'y'), 3), round(pf.spread('x', 'y'), 3))
+pf.predict((0.5, np.pi / 2)) # 0.5 m north
+print('moved ', np.round(pf.mean('x', 'y'), 3), round(pf.spread('x', 'y'), 3))
+# P(near the door), before and after the door network
+near = lambda: round(pf.mass(pf.model.near_door(pf.P)), 3)
+print('door ', near(), pf.update(('door', 0.95)), near())"
+# before [0.458 9.081] 0.328
+# range [0.358 9.066] 0.308 x moves to about the wall range (0.33 m)
+# moved [0.358 9.566] 0.309 0.5 m north
+# door 0.34 True 0.973
+P(door) = 0.95 moves the belief to the region from which the door is seen
+docker run --rm -e ROS_DOMAIN_ID=11 -v "$PWD:/m3d" air-robotics:create3 \
+/m3d/sim/in_sim.sh room206_v1 7.968 8.887 3.2315 python3 /m3d/trial.py \
+room206_v1 3 /m3d/logs/check/trials.csv \
+--dump-particles /m3d/logs/check/p_v1_3
+python3 tools/belief_check.py logs/check/room206_v1_3.log --route --particles \
+logs/check/p_v1_3 \
+-o logs/check/belief_v1_3.png
+# left: the error |mean - true pose| and twice the RMS radius along the trial; the error grows where no
+# sensor is in range, and should stay under the dashed line most of the time (this start is 5 deg off
+# the assumed west: in the reference, the error reaches 0.54 m on the way south, along the dashed line,
+# and falls to 0.1 m once the west wall is followed)
+# right: the particles, the true pose (+) and the mean (x) every 2 m
+python3 tools/belief_check.py logs/room206_v*.log
+# all trials: the median error, and the share of samples whose error exceeds twice the radius
+# (calibrated: about 2%; the reference: median 0.10 m, 2.7% of 8860 samples). One trial alone can be far
+# from 2%: the reference trial above has about a quarter of its samples over the line
