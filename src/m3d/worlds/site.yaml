@@ -1,0 +1,12 @@
+# Room 206 site data, scaled from the floor plan 460SKU2.pdf. Put your tape measurements in site_measured.yaml (Step 0) and compare them with these numbers: python3 tools/site_diff.py
+frame: origin at the SW inside corner of room 206, x east, y north, yaw from x toward y
+room: {W: 8.9, L: 11.1, wall_thickness: 0.15}
+door: {wall: west, y0: 10.20, y1: 11.10, width: 0.9, center: [-0.075, 10.65]}   # its north edge meets the north wall
+alcove: {depth: 1.75, y0: 9.30, y1: 11.1}
+cabinet: {center: [8.0, 10.1], size: [0.6, 1.8], height: 0.75}
+start: [7.9, 8.9, 3.1416]   # south (left) side of the cabinet, 1 m from the east wall, facing west
+rows: {x: [2.1, 4.2, 6.3], tables_per_block: 3, wall_gap: 0.1}
+aisle: {y: 4.9, width: 1.0}   # east-west, the only crossing
+table: {'sx': 1.8, 'sy': 0.6, 'h': 0.72, 'leg': 0.04}   # sx: nominal; the length fits the block
+chair: {'s': 0.42, 'h': 0.45, 'back': 0.85, 'leg_r': 0.012}
+map: {file: map206_labels.csv, resolution: 0.2, origin: [-2.2, -0.2], cols: 57, rows: 58}

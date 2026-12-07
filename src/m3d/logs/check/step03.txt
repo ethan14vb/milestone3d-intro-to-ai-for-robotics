@@ -1,0 +1,7 @@
+step 40  true x =  8.94  estimate =  8.64  spread = 0.14  ESS = 1911.6
+before [0.458 9.081] 0.328
+range  [0.358 9.066] 0.308
+moved  [0.358 9.566] 0.309
+door  0.34 True 0.973
+step3.sh: line 24: syntax error near unexpected token `door'
+step3.sh: line 24: `P(door) = 0.95 moves the belief to the region from which the door is seen'
