@@ -10,6 +10,9 @@
 cd "$(dirname "$(readlink -f "$0")")"              # src/m3d
 mkdir -p logs/check
 LOG=logs/check/step10.txt
+# logged: append stdin to the check record (and show it), after one header per run of this script
+RUN="===== $(date '+%F %T')  ./$(basename "$0") $* ====="
+logged() { grep -qxF "$RUN" "$LOG" 2>/dev/null || echo "$RUN" >> "$LOG"; tee -a "$LOG"; }
 IMG=air-robotics:create3
 WS=$(cd ../.. && pwd)
 source ./robot.env
@@ -42,7 +45,7 @@ case "$1" in
     ;;
   check)
     [ -n "$4" ] || { echo "usage: ./step10.sh check K STOP_ERR \"PLACEMENT\""; exit 1; }
-    docker run --rm -i -v "$WS:/ws" -w /ws/src/m3d "$IMG" bash -c "$ROS exec bash -s" <<EOF 2>&1 | tee -a "$LOG"
+    docker run --rm -i -v "$WS:/ws" -w /ws/src/m3d "$IMG" bash -c "$ROS exec bash -s" <<EOF 2>&1 | logged
 # every topic of terminal 1, each with a nonzero message count
 ros2 bag info logs/real_$K
 python3 tools/real_trial.py $K --stop-err $3 --placement "$4" --photo \

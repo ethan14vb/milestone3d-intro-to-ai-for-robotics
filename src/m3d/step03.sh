@@ -6,6 +6,9 @@
 cd "$(dirname "$(readlink -f "$0")")"              # src/m3d
 mkdir -p logs/check
 LOG=logs/check/step03.txt
+# logged: append stdin to the check record (and show it), after one header per run of this script
+RUN="===== $(date '+%F %T')  ./$(basename "$0") $* ====="
+logged() { grep -qxF "$RUN" "$LOG" 2>/dev/null || echo "$RUN" >> "$LOG"; tee -a "$LOG"; }
 IMG=air-robotics:create3
 ros() { docker run --rm -i -v "$PWD:/m3d" -w /m3d "$IMG" bash -c 'source /opt/ros/jazzy/setup.bash && exec bash -s'; }
 own() { docker run --rm -v "$PWD:/m3d" "$IMG" chown -R "$(id -u):$(id -g)" /m3d/logs >/dev/null 2>&1; }
@@ -17,7 +20,7 @@ if [ "$1" = trial ]; then
   /m3d/sim/in_sim.sh room206_v1 7.968 8.887 3.2315 python3 /m3d/trial.py \
   room206_v1 3 /m3d/logs/check/trials.csv \
   --dump-particles /m3d/logs/check/p_v1_3
-  ros <<'EOF' 2>&1 | tee -a "$LOG"
+  ros <<'EOF' 2>&1 | logged
 python3 tools/belief_check.py logs/check/room206_v1_3.log --route --particles \
 logs/check/p_v1_3 \
 -o logs/check/belief_v1_3.png
@@ -31,7 +34,7 @@ EOF
 fi
 
 # ----- A: the library alone, then the room's model -----
-ros <<'EOF' 2>&1 | tee -a "$LOG"
+ros <<'EOF' 2>&1 | logged
 python3 provided/examples/corridor.py | tail -1
 python3 -c "
 import sys; sys.path[:0] = ['m3d', 'provided']
@@ -63,7 +66,7 @@ if ! ls logs/room206_v*.log >/dev/null 2>&1; then
   echo "C skipped: no trial logs yet (logs/room206_v*.log); run the trials of Step 5 (./step05.sh) first"
   exit 0
 fi
-ros <<'EOF' 2>&1 | tee -a "$LOG"
+ros <<'EOF' 2>&1 | logged
 python3 tools/belief_check.py logs/room206_v*.log
 EOF
 # all trials: the median error, and the share of samples whose error exceeds twice the radius

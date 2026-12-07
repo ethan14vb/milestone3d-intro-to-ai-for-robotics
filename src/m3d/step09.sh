@@ -13,6 +13,9 @@
 cd "$(dirname "$(readlink -f "$0")")"              # src/m3d
 mkdir -p logs/check
 LOG=logs/check/step09.txt
+# logged: append stdin to the check record (and show it), after one header per run of this script
+RUN="===== $(date '+%F %T')  ./$(basename "$0") $* ====="
+logged() { grep -qxF "$RUN" "$LOG" 2>/dev/null || echo "$RUN" >> "$LOG"; tee -a "$LOG"; }
 IMG=air-robotics:create3
 WS=$(cd ../.. && pwd)
 source ./robot.env
@@ -35,7 +38,7 @@ MODE=${1:-selftest}
 
 case "$MODE" in
   selftest)
-    ros <<'EOF' 2>&1 | tee -a "$LOG"
+    ros <<'EOF' 2>&1 | logged
 # no robot: the fit on synthetic readings; ends with "selftest PASS"
 python3 tools/ir_calib.py selftest
 EOF
@@ -46,7 +49,7 @@ EOF
     robot "python3 tools/ir_calib.py record --sensor $2 --dist $3 ${4:+--target $4}"
     ;;
   fit)
-    ros <<'EOF' 2>&1 | tee -a "$LOG"
+    ros <<'EOF' 2>&1 | logged
 python3 tools/ir_calib.py fit logs/ir_raw.csv -o logs/ir_calib.json
 # per sensor: I0, s, the residuals in cm, the no-return level; compare s with 0.0365 m of Equation 2
 EOF
@@ -54,7 +57,7 @@ EOF
   rref)
     need_domain
     # robot at the center of the cell next to a wall (0.30 m from it, wall on the left); put the value in robot.env
-    robot "python3 tools/ir_calib.py rref --calib logs/ir_calib.json" 2>&1 | tee -a "$LOG"
+    robot "python3 tools/ir_calib.py rref --calib logs/ir_calib.json" 2>&1 | logged
     ;;
   teleop)
     need_domain; N=${2:?usage: ./step09.sh teleop N}
@@ -74,7 +77,7 @@ EOF
       | tee "logs/learn_real_$N.log"
     ;;
   label)
-    ros <<'EOF' 2>&1 | tee -a "$LOG"
+    ros <<'EOF' 2>&1 | logged
 # the belief along each teleop drive over the map (logs/replay_teleop_N.png), and its windows as WIN lines
 for b in logs/teleop_*/; do
   n=$(basename "$b"); python3 tools/replay.py "logs/$n" -o "logs/replay_$n" --calib logs/ir_calib.json
@@ -85,7 +88,7 @@ python3 tools/label_windows.py logs/replay_teleop_*.log $(ls logs/learn_real_*.l
 EOF
     ;;
   learn)
-    ros <<'EOF' 2>&1 | tee -a "$LOG"
+    ros <<'EOF' 2>&1 | logged
 python3 tools/learn_cpts.py logs/real_labeled.csv -o logs/cpts_real.json --compare \
 logs/cpts_sim.json
 EOF

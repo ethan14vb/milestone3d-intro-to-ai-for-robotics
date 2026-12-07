@@ -8,6 +8,9 @@
 cd "$(dirname "$(readlink -f "$0")")"              # src/m3d
 mkdir -p logs/check
 LOG=logs/check/step04.txt
+# logged: append stdin to the check record (and show it), after one header per run of this script
+RUN="===== $(date '+%F %T')  ./$(basename "$0") $* ====="
+logged() { grep -qxF "$RUN" "$LOG" 2>/dev/null || echo "$RUN" >> "$LOG"; tee -a "$LOG"; }
 IMG=air-robotics:create3
 ROS='source /opt/ros/jazzy/setup.bash &&'
 ros() { docker run --rm -i -v "$PWD:/m3d" -w /m3d "$IMG" bash -c 'source /opt/ros/jazzy/setup.bash && exec bash -s'; }
@@ -21,7 +24,7 @@ cleanup() {
 trap cleanup EXIT
 
 if [ "$MODE" = all ] || [ "$MODE" = selftest ]; then
-  ros <<'EOF' 2>&1 | tee -a "$LOG"
+  ros <<'EOF' 2>&1 | logged
 # the planner's self-test in the model (about 50 s): "reached 10/10"
 python3 provided/room206.py
 EOF
@@ -41,7 +44,7 @@ if [ "$MODE" = all ] || [ "$MODE" = gui ]; then
   # PLAN after every macro-action (the action, the belief mean, P(doorway)), OBSTACLE when a bump is marked,
   # EDGE and DOORNET where the west wall ends, ANCHOR when the door check fixes the pose, then STOP or TIMEOUT
   gnome-terminal --title=launch -- docker logs -f m3d_sim
-  echo "--- $(date '+%F %T') trial in $WORLD, /m3d/status:" >> "$LOG"
+  echo "--- $(date '+%F %T') trial in $WORLD, /m3d/status:" | logged >/dev/null
   gnome-terminal --title=m3d_status -- bash -c "docker exec -e PYTHONUNBUFFERED=1 m3d_sim bash -c \
     '$ROS ros2 topic echo /m3d/status --field data' 2>&1 | tee -a '$LOG'"
 
@@ -52,5 +55,5 @@ fi
 
 # the same, for a trial of Step 5 (once ./step05.sh has run)
 if [ -f logs/room206_v2_4.log ]; then
-  grep -E 'PLAN|OBSTACLE|EDGE|DOORNET|ANCHOR|STOP|TIMEOUT' logs/room206_v2_4.log 2>&1 | tee -a "$LOG"
+  grep -E 'PLAN|OBSTACLE|EDGE|DOORNET|ANCHOR|STOP|TIMEOUT' logs/room206_v2_4.log 2>&1 | logged
 fi

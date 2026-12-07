@@ -6,6 +6,9 @@
 cd "$(dirname "$(readlink -f "$0")")"              # src/m3d
 mkdir -p logs/check
 LOG=logs/check/step01.txt
+# logged: append stdin to the check record (and show it), after one header per run of this script
+RUN="===== $(date '+%F %T')  ./$(basename "$0") $* ====="
+logged() { grep -qxF "$RUN" "$LOG" 2>/dev/null || echo "$RUN" >> "$LOG"; tee -a "$LOG"; }
 IMG=air-robotics:create3
 ROS='source /opt/ros/jazzy/setup.bash &&'
 MODE=${1:-all}
@@ -47,7 +50,7 @@ ros2 topic list | grep -E \
 ros2 topic echo /ir_intensity --once | grep -E "frame_id|value"
 timeout 8 ros2 topic hz /ir_intensity | grep "average rate" | tail -1
 timeout 8 ros2 topic hz /imu | grep "average rate" | tail -1
-ros2 topic echo /sim_ground_truth_pose --once --field pose.pose.position' 2>&1 | tee -a "$LOG"
+ros2 topic echo /sim_ground_truth_pose --once --field pose.pose.position' 2>&1 | logged
 # the six topics; seven readings named side_left ... right, in that order: 15 (no return) on the sides, and
 # about 75-80, 145-151 and 72-78 for front_left, front_center_left, front_center_right (they vary from run to
 # run; 149 is 0.115 m by Equation 2: the sensor sits a little behind the bumper's front)

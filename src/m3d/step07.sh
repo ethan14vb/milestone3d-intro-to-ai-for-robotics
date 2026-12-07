@@ -6,6 +6,9 @@
 cd "$(dirname "$(readlink -f "$0")")"              # src/m3d
 mkdir -p logs/check
 LOG=logs/check/step07.txt
+# logged: append stdin to the check record (and show it), after one header per run of this script
+RUN="===== $(date '+%F %T')  ./$(basename "$0") $* ====="
+logged() { grep -qxF "$RUN" "$LOG" 2>/dev/null || echo "$RUN" >> "$LOG"; tee -a "$LOG"; }
 IMG=air-robotics:create3
 source ./robot.env
 ros() { docker run --rm -i -v "$PWD:/m3d" -w /m3d "$IMG" bash -c 'source /opt/ros/jazzy/setup.bash && exec bash -s'; }
@@ -14,7 +17,7 @@ if [ "$1" = robot ]; then
   [ -n "$DOMAIN" ] || { echo "set DOMAIN (the robot's domain ID) in robot.env first"; exit 1; }
   # the commands that run forever (topic hz) are cut after 10 s
   docker run --rm -i --net=host -e ROS_DOMAIN_ID="$DOMAIN" -e RMW_IMPLEMENTATION=rmw_fastrtps_cpp "$IMG" \
-    bash -c 'source /opt/ros/jazzy/setup.bash && exec bash -s' <<'EOF' 2>&1 | tee -a "$LOG"
+    bash -c 'source /opt/ros/jazzy/setup.bash && exec bash -s' <<'EOF' 2>&1 | logged
 ros2 topic list --no-daemon --spin-time 10
 # expect /battery_state /cmd_vel /hazard_detection /imu /ir_intensity /mouse /odom /wheel_vels ... (about 25)
 # geometry_msgs/msg/Twist on Humble firmware; TwistStamped on newer firmware
@@ -28,7 +31,7 @@ EOF
   exit 0
 fi
 
-ros <<'EOF' 2>&1 | tee -a "$LOG"
+ros <<'EOF' 2>&1 | logged
 # the usage line of the reference's arguments
 python3 m3d/mission.py --help | head -3
 EOF
@@ -40,7 +43,7 @@ sleep 12
 ros2 node info /m3d_mission | sed -n "/Subscribers/,/Service Servers/p" | grep -v \
 Service
 ros2 topic info /cmd_vel --verbose | grep -E "Node name|Topic type:|Endpoint type"
-kill -INT %1; wait' 2>&1 | tee -a "$LOG"
+kill -INT %1; wait' 2>&1 | logged
 # subscribers /hazard_detection /imu /ir_intensity /odom (and /clock); publishers /cmd_vel /m3d/belief
 # /m3d/status
 # /cmd_vel: m3d_mission publishes geometry_msgs/msg/Twist, motion_control subscribes TwistStamped. The

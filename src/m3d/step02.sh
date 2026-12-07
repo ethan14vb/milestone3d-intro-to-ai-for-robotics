@@ -6,6 +6,9 @@
 cd "$(dirname "$(readlink -f "$0")")"              # src/m3d
 mkdir -p logs/check
 LOG=logs/check/step02.txt
+# logged: append stdin to the check record (and show it), after one header per run of this script
+RUN="===== $(date '+%F %T')  ./$(basename "$0") $* ====="
+logged() { grep -qxF "$RUN" "$LOG" 2>/dev/null || echo "$RUN" >> "$LOG"; tee -a "$LOG"; }
 IMG=air-robotics:create3
 ros() { docker run --rm -i -v "$PWD:/m3d" -w /m3d "$IMG" bash -c 'source /opt/ros/jazzy/setup.bash && exec bash -s'; }
 # files the containers write belong to root: give logs/ back to you at the end
@@ -22,7 +25,7 @@ if [ "$1" = learn-door ]; then
 fi
 
 # ----- A: the networks with the starting CPTs -----
-ros <<'EOF' 2>&1 | tee -a "$LOG"
+ros <<'EOF' 2>&1 | logged
 python3 -c "
 import sys; sys.path.insert(0, 'm3d')
 from mission import feature_posterior, door_posterior
@@ -48,7 +51,7 @@ if ! ls logs/room206_v*.log >/dev/null 2>&1; then
   echo "B skipped: no trial logs yet (logs/room206_v*.log); run the trials of Step 5 (./step05.sh) first"
   exit 0
 fi
-ros <<'EOF' 2>&1 | tee -a "$LOG"
+ros <<'EOF' 2>&1 | logged
 # one line per evidence window: a few hundred per trial
 grep -c '^WIN ' logs/room206_v1_3.log
 # each door event: run, gap, front, legs, P(door), true position
