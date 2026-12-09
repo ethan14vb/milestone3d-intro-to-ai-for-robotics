@@ -63,7 +63,14 @@ def main():
                             + sys.argv[4:] + ['--ros-args', '-p', 'use_sim_time:=true'],
                             stdout=open(log, 'w'), stderr=subprocess.STDOUT)
     t0 = time.time()
-    while proc.poll() is None and time.time() - t0 < 1500:     # the mission's own timeout is 600 s of sim time
+    # [team] the cutoff in simulated time: the mission's timeout (600 s, or --timeout) plus 60 s. The reference cut at
+    # 1500 s of wall time, which at 2 simulations at once (about 0.33x real time here) ended trials at about 500 s of
+    # simulated time, before the mission's own TIMEOUT, and recorded them as NO_RESULT. 4 h of wall time stays as a
+    # guard against a hung simulation.
+    args = sys.argv[4:]
+    t_max = float(args[args.index('--timeout') + 1]) if '--timeout' in args else 600.0
+    sim_t = lambda: n.path[-1][0] - n.path[0][0] if len(n.path) > 1 else 0.0
+    while proc.poll() is None and sim_t() < t_max + 60 and time.time() - t0 < 4 * 3600:
         rclpy.spin_once(n, timeout_sec=0.1)
     for _ in range(10):                                         # the last status lines and poses
         rclpy.spin_once(n, timeout_sec=0.1)

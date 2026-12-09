@@ -59,12 +59,19 @@ grep DOORNET logs/room206_v1_3.log
 # the windows of all trials, and the door events of the learning-mode trials if there are any (the door network
 # is learned only from events of both labels, door and other; normal trials give nearly all 'door')
 python3 tools/label_windows_updated.py logs/room206_v*.log $(ls logs/learn/room206_v*.log 2>/dev/null) -o logs/sim_labeled_updated.csv
-python3 tools/learn_cpts.py logs/sim_labeled_updated.csv -o logs/cpts_sim.json
-# the learned CPTs next to the starting ones; '<--' marks a difference of 0.15 or more
+# [team] the updated labels, learned with the starting CPTs as a prior worth 20 observations per row (Bayesian
+# estimation: the door network has only 4 'other' events). Written to its own file: logs/cpts_sim.json is the baseline
+python3 tools/learn_cpts.py logs/sim_labeled_updated.csv -o logs/cpts_sim_updated.json --prior-strength 20 \
+--compare logs/cpts_sim.json
+# the learned CPTs next to the baseline's learned CPTs; '<--' marks a difference of 0.15 or more
+# held-out comparison of the two labelings (train on trials k = 0-7, test on k = 8, 9): with each set's own prior,
+# and with a uniform prior (how the particle filter uses the network)
+python3 tools/eval_cpts.py logs/sim_labeled.csv logs/sim_labeled_updated.csv --names reference updated
+python3 tools/eval_cpts.py logs/sim_labeled.csv logs/sim_labeled_updated.csv --names reference updated --uniform-prior
 python3 -c "
 import sys; sys.path.insert(0, 'm3d')
 import mission as M
-M.load_cpts('logs/cpts_sim.json')
+M.load_cpts('logs/cpts_sim_updated.json')
 for e in [(2, 1, 0), (1, 0, 0), (0, 0, 1), (0, 0, 0)]:
     print('feature', e, M.feature_posterior(*e).round(3))"
 EOF
