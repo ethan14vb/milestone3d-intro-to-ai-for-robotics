@@ -1,0 +1,97 @@
+===== 2026-12-06 21:55:09  ./step06.sh  =====
+PASS stale: stops within 1 s
+PASS stale: stays stopped
+PASS stale: drives on after the sensor returns
+PASS Ctrl-C: last command is zero
+PASS Ctrl-C: robot stops within 1 s
+PASS limits: max |v| = 0.150 <= 0.2, max |w| = 1.000 <= 1.2 (151 commands)
+ALL PASS
+===== 2026-12-09 18:22:49  ./step06.sh talker =====
+[0m[INFO] [1796858572.037965713] [talker]: Publishing: 'Hello World: 1'[0m
+[0m[INFO] [1796858573.040299078] [talker]: Publishing: 'Hello World: 2'[0m
+[0m[INFO] [1796858574.037912700] [talker]: Publishing: 'Hello World: 3'[0m
+[0m[INFO] [1796858575.037883913] [talker]: Publishing: 'Hello World: 4'[0m
+[0m[INFO] [1796858576.037911726] [talker]: Publishing: 'Hello World: 5'[0m
+[0m[INFO] [1796858577.038318245] [talker]: Publishing: 'Hello World: 6'[0m
+[0m[INFO] [1796858578.038350345] [talker]: Publishing: 'Hello World: 7'[0m
+[0m[INFO] [1796858579.037915525] [talker]: Publishing: 'Hello World: 8'[0m
+[0m[INFO] [1796858580.038135990] [talker]: Publishing: 'Hello World: 9'[0m
+[0m[INFO] [1796858581.038336746] [talker]: Publishing: 'Hello World: 10'[0m
+[0m[INFO] [1796858582.038377029] [talker]: Publishing: 'Hello World: 11'[0m
+[0m[INFO] [1796858583.037978056] [talker]: Publishing: 'Hello World: 12'[0m
+[0m[INFO] [1796858584.037884967] [talker]: Publishing: 'Hello World: 13'[0m
+[0m[INFO] [1796858585.037887724] [talker]: Publishing: 'Hello World: 14'[0m
+[0m[INFO] [1796858586.038311871] [talker]: Publishing: 'Hello World: 15'[0m
+[0m[INFO] [1796858587.037881573] [talker]: Publishing: 'Hello World: 16'[0m
+[0m[INFO] [1796858588.038348341] [talker]: Publishing: 'Hello World: 17'[0m
+[0m[INFO] [1796858589.037931387] [talker]: Publishing: 'Hello World: 18'[0m
+[0m[INFO] [1796858590.037941332] [talker]: Publishing: 'Hello World: 19'[0m
+[0m[INFO] [1796858591.037897943] [talker]: Publishing: 'Hello World: 20'[0m
+[0m[INFO] [1796858592.039800875] [talker]: Publishing: 'Hello World: 21'[0m
+[0m[INFO] [1796858593.038321536] [talker]: Publishing: 'Hello World: 22'[0m
+[0m[INFO] [1796858594.038332289] [talker]: Publishing: 'Hello World: 23'[0m
+[0m[INFO] [1796858595.037877825] [talker]: Publishing: 'Hello World: 24'[0m
+[0m[INFO] [1796858596.037915768] [talker]: Publishing: 'Hello World: 25'[0m
+[0m[INFO] [1796858597.037914604] [talker]: Publishing: 'Hello World: 26'[0m
+[0m[INFO] [1796858598.037956162] [talker]: Publishing: 'Hello World: 27'[0m
+[0m[INFO] [1796858599.037921569] [talker]: Publishing: 'Hello World: 28'[0m
+[0m[INFO] [1796858600.038326513] [talker]: Publishing: 'Hello World: 29'[0m
+[0m[INFO] [1796858601.038056048] [talker]: Publishing: 'Hello World: 30'[0m
+^X[0m[INFO] [1796858602.038342698] [talker]: Publishing: 'Hello World: 31'[0m
+^C[0m[INFO] [1796858602.334562101] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+===== 2026-12-09 18:27:14  ./step06.sh talker =====
+[0m[INFO] [1796858837.271214966] [talker]: Publishing: 'Hello World: 1'[0m
+[0m[INFO] [1796858838.271650455] [talker]: Publishing: 'Hello World: 2'[0m
+[0m[INFO] [1796858839.271606794] [talker]: Publishing: 'Hello World: 3'[0m
+[0m[INFO] [1796858840.271145373] [talker]: Publishing: 'Hello World: 4'[0m
+[0m[INFO] [1796858841.271629367] [talker]: Publishing: 'Hello World: 5'[0m
+[0m[INFO] [1796858842.271718774] [talker]: Publishing: 'Hello World: 6'[0m
+[0m[INFO] [1796858843.271149723] [talker]: Publishing: 'Hello World: 7'[0m
+[0m[INFO] [1796858844.271418978] [talker]: Publishing: 'Hello World: 8'[0m
+[0m[INFO] [1796858845.271602750] [talker]: Publishing: 'Hello World: 9'[0m
+[0m[INFO] [1796858846.271180665] [talker]: Publishing: 'Hello World: 10'[0m
+[0m[INFO] [1796858847.271905127] [talker]: Publishing: 'Hello World: 11'[0m
+[0m[INFO] [1796858848.271216298] [talker]: Publishing: 'Hello World: 12'[0m
+[0m[INFO] [1796858849.271646765] [talker]: Publishing: 'Hello World: 13'[0m
+[0m[INFO] [1796858850.271221005] [talker]: Publishing: 'Hello World: 14'[0m
+[0m[INFO] [1796858851.271211809] [talker]: Publishing: 'Hello World: 15'[0m
+[0m[INFO] [1796858852.271235873] [talker]: Publishing: 'Hello World: 16'[0m
+[0m[INFO] [1796858853.271634439] [talker]: Publishing: 'Hello World: 17'[0m
+[0m[INFO] [1796858854.271658470] [talker]: Publishing: 'Hello World: 18'[0m
+[0m[INFO] [1796858855.271476050] [talker]: Publishing: 'Hello World: 19'[0m
+^C[0m[INFO] [1796858856.172906165] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+===== 2026-12-09 18:28:45  ./step06.sh talker =====
+[0m[INFO] [1796858927.921936274] [talker]: Publishing: 'Hello World: 1'[0m
+[0m[INFO] [1796858928.921439763] [talker]: Publishing: 'Hello World: 2'[0m
+[0m[INFO] [1796858929.921418057] [talker]: Publishing: 'Hello World: 3'[0m
+[0m[INFO] [1796858930.921442153] [talker]: Publishing: 'Hello World: 4'[0m
+^C[0m[INFO] [1796858931.802379985] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+===== 2026-12-09 18:37:40  ./step06.sh talker =====
+[0m[INFO] [1796859462.925020739] [talker]: Publishing: 'Hello World: 1'[0m
+[0m[INFO] [1796859463.925367179] [talker]: Publishing: 'Hello World: 2'[0m
+[0m[INFO] [1796859464.925402384] [talker]: Publishing: 'Hello World: 3'[0m
+[0m[INFO] [1796859465.924957911] [talker]: Publishing: 'Hello World: 4'[0m
+[0m[INFO] [1796859466.925358774] [talker]: Publishing: 'Hello World: 5'[0m
+[0m[INFO] [1796859467.925361886] [talker]: Publishing: 'Hello World: 6'[0m
+[0m[INFO] [1796859468.925319758] [talker]: Publishing: 'Hello World: 7'[0m
+[0m[INFO] [1796859469.924922699] [talker]: Publishing: 'Hello World: 8'[0m
+[0m[INFO] [1796859470.925460106] [talker]: Publishing: 'Hello World: 9'[0m
+[0m[INFO] [1796859471.925353339] [talker]: Publishing: 'Hello World: 10'[0m
+[0m[INFO] [1796859472.924891831] [talker]: Publishing: 'Hello World: 11'[0m
+[0m[INFO] [1796859473.924862110] [talker]: Publishing: 'Hello World: 12'[0m
+[0m[INFO] [1796859474.925354048] [talker]: Publishing: 'Hello World: 13'[0m
+[0m[INFO] [1796859475.925402555] [talker]: Publishing: 'Hello World: 14'[0m
+^C[0m[INFO] [1796859476.310465543] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+===== 2026-12-09 18:39:17  ./step06.sh talker =====
+[0m[INFO] [1796859559.402930151] [talker]: Publishing: 'Hello World: 1'[0m
+[0m[INFO] [1796859560.402892153] [talker]: Publishing: 'Hello World: 2'[0m
+[0m[INFO] [1796859561.402982765] [talker]: Publishing: 'Hello World: 3'[0m
+[0m[INFO] [1796859562.403353585] [talker]: Publishing: 'Hello World: 4'[0m
+[0m[INFO] [1796859563.403587215] [talker]: Publishing: 'Hello World: 5'[0m
+[0m[INFO] [1796859564.402938891] [talker]: Publishing: 'Hello World: 6'[0m
+[0m[INFO] [1796859565.402973123] [talker]: Publishing: 'Hello World: 7'[0m
+^^C[0m[INFO] [1796859566.403336820] [talker]: Publishing: 'Hello World: 8'[0m
+[0m[INFO] [1796859567.402866810] [talker]: Publishing: 'Hello World: 9'[0m
+[0m[INFO] [1796859568.402898583] [talker]: Publishing: 'Hello World: 10'[0m
+[0m[INFO] [1796859569.403338868] [talker]: Publishing: 'Hello World: 11'[0m
+^C[0m[INFO] [1796859570.161063118] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m

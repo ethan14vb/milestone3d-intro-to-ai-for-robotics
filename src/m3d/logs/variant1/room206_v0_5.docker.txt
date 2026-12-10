@@ -1,0 +1,1 @@
+{"world": "room206_v0", "k": "5", "result": "STOP door", "success": 1, "stop_err": 0.056, "t": 192.8, "dist": 17.86, "bumps": 0, "p_door": "0.99", "end_x": -0.095, "end_y": 10.702, "wall_s": 573, "events": "EDGE left wall ended after 4.47 m | DOORNET run=4.47 gap=0.63 front=True legs=False P(door)=0.99 P(near door)=0.49"}

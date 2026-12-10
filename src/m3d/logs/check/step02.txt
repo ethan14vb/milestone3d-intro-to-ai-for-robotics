@@ -1,0 +1,196 @@
+===== 2026-12-06 21:46:49  ./step02.sh  =====
+feature (2, 1, 0) [0.993 0.006 0.   ]
+feature (1, 0, 0) [0.234 0.491 0.276]
+feature (0, 0, 1) [0.026 0.643 0.33 ]
+feature (0, 0, 0) [0.007 0.044 0.95 ]
+door (1, 1, 1, 0) 0.942
+door (1, 0, 0, 1) 0.001
+door (0, 1, 1, 0) 0.461
+[-0.0, 0.115, 0.155, None]
+{'L': (0, 0, 0), 'F': (2, 1, 0), 'R': (0, 0, 1)}
+===== 2026-12-07 14:16:29  ./step02.sh learn-door =====
+feature (2, 1, 0) [0.993 0.006 0.   ]
+feature (1, 0, 0) [0.234 0.491 0.276]
+feature (0, 0, 1) [0.026 0.643 0.33 ]
+feature (0, 0, 0) [0.007 0.044 0.95 ]
+door (1, 1, 1, 0) 0.942
+door (1, 0, 0, 1) 0.001
+door (0, 1, 1, 0) 0.461
+[-0.0, 0.115, 0.155, None]
+{'L': (0, 0, 0), 'F': (2, 1, 0), 'R': (0, 0, 1)}
+221
+[  211.8] DOORNET run=4.60 gap=0.62 front=True legs=False P(door)=0.94 P(near door)=0.27 gt=(0.21,10.80)
+28236 rows -> logs/sim_labeled.csv
+28197 windows (flat, leg, none = [202, 1148, 26847]), 35 door and 4 other events -> logs/cpts_sim.json
+prior_c  learned: 0.007 0.041 0.952
+         other: 0.250 0.100 0.650  <-- 0.15 or more
+p_hit    learned: 0.049 0.161 0.790 0.648 0.232 0.120 0.973 0.023 0.004
+         other: 0.050 0.150 0.800 0.450 0.450 0.100 0.970 0.025 0.005  <-- 0.15 or more
+p_multi  learned: 0.564 0.001 0.000
+         other: 0.600 0.100 0.010
+p_bump   learned: 0.005 0.038 0.005
+         other: 0.100 0.300 0.010  <-- 0.15 or more
+prior_d  learned: 0.878
+         other: 0.200  <-- 0.15 or more
+p_a      learned: 0.946 0.167
+         other: 0.950 0.500  <-- 0.15 or more
+p_g      learned: 0.053 0.921 0.026 0.286 0.571 0.143
+         other: 0.050 0.900 0.050 0.450 0.250 0.300  <-- 0.15 or more
+p_f      learned: 0.973 0.333
+         other: 0.900 0.150  <-- 0.15 or more
+p_k      learned: 0.027 0.167
+         other: 0.050 0.400  <-- 0.15 or more
+feature (2, 1, 0) [0.999 0.001 0.   ]
+feature (1, 0, 0) [0.016 0.288 0.696]
+feature (0, 0, 1) [0.    0.166 0.834]
+feature (0, 0, 0) [0.    0.027 0.973]
+===== 2026-12-07 16:02:57  ./step02_updated.sh  =====
+feature (2, 1, 0) [0.993 0.006 0.   ]
+feature (1, 0, 0) [0.234 0.491 0.276]
+feature (0, 0, 1) [0.026 0.643 0.33 ]
+feature (0, 0, 0) [0.007 0.044 0.95 ]
+door (1, 1, 1, 0) 0.942
+door (1, 0, 0, 1) 0.001
+door (0, 1, 1, 0) 0.461
+[-0.0, 0.115, 0.155, None]
+{'L': (0, 0, 0), 'F': (2, 1, 0), 'R': (0, 0, 1)}
+221
+[  211.8] DOORNET run=4.60 gap=0.62 front=True legs=False P(door)=0.94 P(near door)=0.27 gt=(0.21,10.80)
+28245 rows -> logs/sim_labeled_updated.csv
+28206 windows (flat, leg, none = [202, 1303, 26701]), 35 door and 4 other events -> logs/cpts_sim.json
+prior_c  learned: 0.007 0.046 0.947
+         other: 0.250 0.100 0.650  <-- 0.15 or more
+p_hit    learned: 0.049 0.161 0.790 0.594 0.284 0.122 0.977 0.019 0.004
+         other: 0.050 0.150 0.800 0.450 0.450 0.100 0.970 0.025 0.005  <-- 0.15 or more
+p_multi  learned: 0.564 0.007 0.000
+         other: 0.600 0.100 0.010
+p_bump   learned: 0.005 0.152 0.000
+         other: 0.100 0.300 0.010
+prior_d  learned: 0.878
+         other: 0.200  <-- 0.15 or more
+p_a      learned: 0.946 0.167
+         other: 0.950 0.500  <-- 0.15 or more
+p_g      learned: 0.053 0.921 0.026 0.286 0.571 0.143
+         other: 0.050 0.900 0.050 0.450 0.250 0.300  <-- 0.15 or more
+p_f      learned: 0.973 0.333
+         other: 0.900 0.150  <-- 0.15 or more
+p_k      learned: 0.027 0.167
+         other: 0.050 0.400  <-- 0.15 or more
+feature (2, 1, 0) [0.99 0.01 0.  ]
+feature (1, 0, 0) [0.017 0.369 0.614]
+feature (0, 0, 1) [0.    0.992 0.008]
+feature (0, 0, 0) [0.    0.024 0.975]
+===== 2026-12-09 18:21:13  ./step02_updated.sh  =====
+feature (2, 1, 0) [0.993 0.006 0.   ]
+feature (1, 0, 0) [0.234 0.491 0.276]
+feature (0, 0, 1) [0.026 0.643 0.33 ]
+feature (0, 0, 0) [0.007 0.044 0.95 ]
+door (1, 1, 1, 0) 0.942
+door (1, 0, 0, 1) 0.001
+door (0, 1, 1, 0) 0.461
+[-0.0, 0.115, 0.155, None]
+{'L': (0, 0, 0), 'F': (2, 1, 0), 'R': (0, 0, 1)}
+221
+[  211.8] DOORNET run=4.60 gap=0.62 front=True legs=False P(door)=0.94 P(near door)=0.27 gt=(0.21,10.80)
+28245 rows -> logs/sim_labeled_updated.csv
+28206 windows (flat, leg, none = [202, 1303, 26701]), 35 door and 4 other events -> logs/cpts_sim_updated.json
+prior_c  learned: 0.007 0.046 0.946
+         other: 0.007 0.046 0.947
+p_hit    learned: 0.045 0.158 0.797 0.593 0.286 0.121 0.977 0.019 0.004
+         other: 0.049 0.161 0.790 0.594 0.284 0.122 0.977 0.019 0.004
+p_multi  learned: 0.568 0.008 0.000
+         other: 0.564 0.007 0.000
+p_bump   learned: 0.009 0.154 0.000
+         other: 0.005 0.152 0.000
+prior_d  learned: 0.661
+         other: 0.878  <-- 0.15 or more
+p_a      learned: 0.964 0.417
+         other: 0.946 0.167  <-- 0.15 or more
+p_g      learned: 0.036 0.945 0.018 0.417 0.333 0.250
+         other: 0.053 0.921 0.026 0.286 0.571 0.143  <-- 0.15 or more
+p_f      learned: 0.964 0.167
+         other: 0.973 0.333  <-- 0.15 or more
+p_k      learned: 0.018 0.333
+         other: 0.027 0.167  <-- 0.15 or more
+prior used for scoring: each set of CPTs its own
+held out: trials k in [8, 9]; training windows: reference 22310, updated 22319
+
+the CPTs (rows flat, leg, none)
+  starting                     prior [0.25 0.1  0.65]  p_bump [0.1  0.3  0.01]  p_multi [0.6  0.1  0.01]
+  learned:reference            prior [0.008 0.049 0.944]  p_bump [0.006 0.041 0.006]  p_multi [0.556 0.001 0.   ]
+  learned:updated              prior [0.008 0.055 0.938]  p_bump [0.006 0.15  0.   ]  p_multi [0.556 0.007 0.   ]
+
+A. held-out windows without a bump (same labels in every CSV): recall per class
+  CPTs                              n    acc    bal   flat   leg  none  logloss
+  starting                       5871  0.975  0.728  0.800 0.400 0.983   0.102
+  learned:reference              5871  0.986  0.563  0.600 0.092 0.998   0.074
+  learned:updated                5871  0.986  0.563  0.600 0.092 0.998   0.072
+
+B. held-out windows with a bump (16 in reference): how each set of CPTs classifies them
+  CPTs                           flat    leg   none   mean P(leg)
+  starting                          2     14      0   0.772
+  learned:reference                 0     14      2   0.689
+  learned:updated                   0     16      0   0.996
+  log-loss under the labels of reference:
+    starting                   4.204 (n 16)
+    learned:reference          1.364 (n 16)
+    learned:updated            7.508 (n 16)
+  log-loss under the labels of updated:
+    starting                   0.324 (n 16)
+    learned:reference          0.451 (n 16)
+    learned:updated            0.004 (n 16)
+
+C. all held-out windows, under the labels of each CSV
+ labels of reference
+  CPTs                              n    acc    bal   flat   leg  none  logloss
+  starting                       5887  0.973  0.727  0.800 0.400 0.980   0.113
+  learned:reference              5887  0.983  0.563  0.600 0.092 0.996   0.077
+  learned:updated                5887  0.983  0.563  0.600 0.092 0.995   0.092
+ labels of updated
+  CPTs                              n    acc    bal   flat   leg  none  logloss
+  starting                       5887  0.975  0.759  0.800 0.494 0.983   0.103
+  learned:reference              5887  0.985  0.615  0.600 0.247 0.998   0.075
+  learned:updated                5887  0.986  0.623  0.600 0.272 0.998   0.072
+prior used for scoring: uniform (1/3 each)
+held out: trials k in [8, 9]; training windows: reference 22310, updated 22319
+
+the CPTs (rows flat, leg, none)
+  starting                     prior [0.25 0.1  0.65]  p_bump [0.1  0.3  0.01]  p_multi [0.6  0.1  0.01]
+  learned:reference            prior [0.008 0.049 0.944]  p_bump [0.006 0.041 0.006]  p_multi [0.556 0.001 0.   ]
+  learned:updated              prior [0.008 0.055 0.938]  p_bump [0.006 0.15  0.   ]  p_multi [0.556 0.007 0.   ]
+
+A. held-out windows without a bump (same labels in every CSV): recall per class
+  CPTs                              n    acc    bal   flat   leg  none  logloss
+  starting                       5871  0.975  0.728  0.800 0.400 0.983   0.329
+  learned:reference              5871  0.975  0.728  0.800 0.400 0.983   0.556
+  learned:updated                5871  0.975  0.728  0.800 0.400 0.983   0.483
+
+B. held-out windows with a bump (16 in reference): how each set of CPTs classifies them
+  CPTs                           flat    leg   none   mean P(leg)
+  starting                          2     14      0   0.885
+  learned:reference                 0     16      0   0.893
+  learned:updated                   0     16      0   0.979
+  log-loss under the labels of reference:
+    starting                   5.899 (n 16)
+    learned:reference          3.998 (n 16)
+    learned:updated            10.366 (n 16)
+  log-loss under the labels of updated:
+    starting                   0.147 (n 16)
+    learned:reference          0.118 (n 16)
+    learned:updated            0.022 (n 16)
+
+C. all held-out windows, under the labels of each CSV
+ labels of reference
+  CPTs                              n    acc    bal   flat   leg  none  logloss
+  starting                       5887  0.973  0.727  0.800 0.400 0.980   0.344
+  learned:reference              5887  0.973  0.727  0.800 0.400 0.980   0.565
+  learned:updated                5887  0.973  0.727  0.800 0.400 0.980   0.509
+ labels of updated
+  CPTs                              n    acc    bal   flat   leg  none  logloss
+  starting                       5887  0.975  0.759  0.800 0.494 0.983   0.329
+  learned:reference              5887  0.975  0.767  0.800 0.519 0.983   0.555
+  learned:updated                5887  0.975  0.767  0.800 0.519 0.983   0.481
+feature (2, 1, 0) [0.989 0.011 0.   ]
+feature (1, 0, 0) [0.017 0.371 0.612]
+feature (0, 0, 1) [0.    0.998 0.002]
+feature (0, 0, 0) [0.    0.024 0.976]
