@@ -1,0 +1,47 @@
+[3.716s] Invoking command in '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/m3d build --build-base /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/build install --record /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/install.log --install-scripts $base/lib/m3d --single-version-externally-managed install_data
+[4.714s] running egg_info
+[4.715s] creating build/m3d/m3d.egg-info
+[4.791s] writing build/m3d/m3d.egg-info/PKG-INFO
+[4.792s] writing dependency_links to build/m3d/m3d.egg-info/dependency_links.txt
+[4.793s] writing entry points to build/m3d/m3d.egg-info/entry_points.txt
+[4.794s] writing requirements to build/m3d/m3d.egg-info/requires.txt
+[4.794s] writing top-level names to build/m3d/m3d.egg-info/top_level.txt
+[4.795s] writing manifest file 'build/m3d/m3d.egg-info/SOURCES.txt'
+[4.954s] reading manifest file 'build/m3d/m3d.egg-info/SOURCES.txt'
+[4.957s] writing manifest file 'build/m3d/m3d.egg-info/SOURCES.txt'
+[4.958s] running build
+[4.959s] running build_py
+[4.960s] creating /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/build
+[4.961s] creating /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/build/lib
+[4.963s] creating /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/build/lib/m3d
+[4.965s] copying m3d/__init__.py -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/build/lib/m3d
+[4.967s] copying m3d/mission.py -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/build/lib/m3d
+[4.969s] running install
+[4.990s] running install_lib
+[5.066s] creating /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages/m3d
+[5.069s] copying /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/build/lib/m3d/__init__.py -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages/m3d
+[5.070s] copying /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/build/lib/m3d/mission.py -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages/m3d
+[5.073s] byte-compiling /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages/m3d/__init__.py to __init__.cpython-312.pyc
+[5.076s] byte-compiling /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages/m3d/mission.py to mission.cpython-312.pyc
+[5.109s] running install_data
+[5.109s] creating /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/ament_index
+[5.111s] creating /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/ament_index/resource_index
+[5.113s] creating /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/ament_index/resource_index/packages
+[5.115s] copying resource/m3d -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/ament_index/resource_index/packages
+[5.116s] copying package.xml -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d
+[5.116s] creating /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/provided
+[5.119s] copying provided/pomcp.py -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/provided
+[5.149s] copying provided/room206.py -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/provided
+[5.152s] copying provided/particle_filter.py -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/provided
+[5.154s] creating /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/worlds
+[5.157s] copying worlds/starts.csv -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/worlds
+[5.158s] copying worlds/map206_labels.csv -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/worlds
+[5.160s] copying worlds/site.yaml -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/worlds
+[5.162s] copying worlds/map206.yaml -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/worlds
+[5.164s] copying worlds/site_measured.yaml -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/worlds
+[5.167s] running install_egg_info
+[5.247s] Copying build/m3d/m3d.egg-info to /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages/m3d-1.0.0-py3.12.egg-info
+[5.253s] running install_scripts
+[5.741s] Installing mission script to /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/m3d
+[5.745s] writing list of installed files to '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/install.log'
+[5.848s] Invoked command in '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/m3d build --build-base /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/build install --record /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/install.log --install-scripts $base/lib/m3d --single-version-externally-managed install_data

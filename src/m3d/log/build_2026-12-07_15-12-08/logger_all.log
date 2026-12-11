@@ -1,0 +1,80 @@
+[0.727s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.727s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=8, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7e70bf106330>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7e70bf106180>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7e70bf106180>>)
+[0.953s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.953s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.953s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.954s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.954s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.954s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.954s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d'
+[0.954s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.955s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.956s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.075s] DEBUG:colcon.colcon_core.package_identification:Package '.' with type 'ros.ament_python' and name 'm3d'
+[1.076s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.076s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.076s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.076s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.076s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'm3d' build argument 'cmake_args' from command line to 'None'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'm3d' build argument 'cmake_target' from command line to 'None'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'm3d' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'm3d' build argument 'cmake_clean_cache' from command line to 'False'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'm3d' build argument 'cmake_clean_first' from command line to 'False'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'm3d' build argument 'cmake_force_configure' from command line to 'False'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'm3d' build argument 'ament_cmake_args' from command line to 'None'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'm3d' build argument 'catkin_cmake_args' from command line to 'None'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'm3d' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.148s] DEBUG:colcon.colcon_core.verb:Building package 'm3d' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d', 'merge_install': False, 'path': '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d', 'symlink_install': False, 'test_result_base': None}
+[1.148s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.151s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.152s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d' with build type 'ament_python'
+[1.152s] Level 1:colcon.colcon_core.shell:create_environment_hook('m3d', 'ament_prefix_path')
+[1.163s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.164s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/hook/ament_prefix_path.dsv'
+[1.172s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/hook/ament_prefix_path.sh'
+[1.174s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.007s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d'
+[2.007s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.856s] DEBUG:colcon.colcon_core.task.python.build:Available setuptools commands: setopt, update_catalog, dist_info, sdist, alias, editable_wheel, clean, install_scripts, bdist, upload, upload_docs, compile_catalog, install_egg_info, easy_install, init_catalog, saveopts, install, develop, build, extract_messages, rotate, bdist_egg, build_scripts, build_clib, install_lib, install_headers, bdist_rpm, register, build_ext, egg_info, install_data, check, build_py, bdist_dumb, test, symlink_data
+[4.872s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/m3d build --build-base /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/build install --record /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/install.log --install-scripts $base/lib/m3d --single-version-externally-managed install_data
+[7.003s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/m3d build --build-base /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/build install --record /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/install.log --install-scripts $base/lib/m3d --single-version-externally-managed install_data
+[7.011s] Level 1:colcon.colcon_core.environment:checking '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d' for CMake module files
+[7.013s] Level 1:colcon.colcon_core.environment:checking '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d' for CMake config files
+[7.015s] Level 1:colcon.colcon_core.environment:checking '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib'
+[7.016s] Level 1:colcon.colcon_core.environment:checking '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/bin'
+[7.016s] Level 1:colcon.colcon_core.environment:checking '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/pkgconfig/m3d.pc'
+[7.017s] Level 1:colcon.colcon_core.environment:checking '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages'
+[7.017s] Level 1:colcon.colcon_core.shell:create_environment_hook('m3d', 'pythonpath')
+[7.018s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/hook/pythonpath.dsv'
+[7.019s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/hook/pythonpath.sh'
+[7.021s] Level 1:colcon.colcon_core.environment:checking '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/bin'
+[7.022s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(m3d)
+[7.022s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/package.dsv'
+[7.025s] INFO:colcon.colcon_core.shell:Creating package script '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/package.sh'
+[7.026s] INFO:colcon.colcon_core.shell:Creating package script '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/package.bash'
+[7.028s] INFO:colcon.colcon_core.shell:Creating package script '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/package.zsh'
+[7.030s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/colcon-core/packages/m3d)
+[7.034s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[7.036s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[7.037s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[7.037s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[7.426s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[7.427s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[7.427s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[7.427s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[7.434s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[7.434s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[7.435s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/local_setup.sh'
+[7.437s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/_local_setup_util_sh.py'
+[7.441s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/setup.sh'
+[7.444s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/local_setup.bash'
+[7.445s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/setup.bash'
+[7.448s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/local_setup.zsh'
+[7.449s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/setup.zsh'

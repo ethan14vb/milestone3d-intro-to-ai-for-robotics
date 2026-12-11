@@ -1,0 +1,45 @@
+running egg_info
+creating ../../build/m3d/m3d.egg-info
+writing ../../build/m3d/m3d.egg-info/PKG-INFO
+writing dependency_links to ../../build/m3d/m3d.egg-info/dependency_links.txt
+writing entry points to ../../build/m3d/m3d.egg-info/entry_points.txt
+writing requirements to ../../build/m3d/m3d.egg-info/requires.txt
+writing top-level names to ../../build/m3d/m3d.egg-info/top_level.txt
+writing manifest file '../../build/m3d/m3d.egg-info/SOURCES.txt'
+reading manifest file '../../build/m3d/m3d.egg-info/SOURCES.txt'
+writing manifest file '../../build/m3d/m3d.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /ws/build/m3d/build
+creating /ws/build/m3d/build/lib
+creating /ws/build/m3d/build/lib/m3d
+copying m3d/__init__.py -> /ws/build/m3d/build/lib/m3d
+copying m3d/mission.py -> /ws/build/m3d/build/lib/m3d
+running install
+running install_lib
+creating /ws/install/m3d/lib/python3.12/site-packages/m3d
+copying /ws/build/m3d/build/lib/m3d/__init__.py -> /ws/install/m3d/lib/python3.12/site-packages/m3d
+copying /ws/build/m3d/build/lib/m3d/mission.py -> /ws/install/m3d/lib/python3.12/site-packages/m3d
+byte-compiling /ws/install/m3d/lib/python3.12/site-packages/m3d/__init__.py to __init__.cpython-312.pyc
+byte-compiling /ws/install/m3d/lib/python3.12/site-packages/m3d/mission.py to mission.cpython-312.pyc
+running install_data
+creating /ws/install/m3d/share/ament_index
+creating /ws/install/m3d/share/ament_index/resource_index
+creating /ws/install/m3d/share/ament_index/resource_index/packages
+copying resource/m3d -> /ws/install/m3d/share/ament_index/resource_index/packages
+copying package.xml -> /ws/install/m3d/share/m3d
+creating /ws/install/m3d/share/m3d/provided
+copying provided/pomcp.py -> /ws/install/m3d/share/m3d/provided
+copying provided/room206.py -> /ws/install/m3d/share/m3d/provided
+copying provided/particle_filter.py -> /ws/install/m3d/share/m3d/provided
+creating /ws/install/m3d/share/m3d/worlds
+copying worlds/starts.csv -> /ws/install/m3d/share/m3d/worlds
+copying worlds/map206_labels.csv -> /ws/install/m3d/share/m3d/worlds
+copying worlds/site.yaml -> /ws/install/m3d/share/m3d/worlds
+copying worlds/map206.yaml -> /ws/install/m3d/share/m3d/worlds
+copying worlds/site_measured.yaml -> /ws/install/m3d/share/m3d/worlds
+running install_egg_info
+Copying ../../build/m3d/m3d.egg-info to /ws/install/m3d/lib/python3.12/site-packages/m3d-1.0.0-py3.12.egg-info
+running install_scripts
+Installing mission script to /ws/install/m3d/lib/m3d
+writing list of installed files to '/ws/build/m3d/install.log'

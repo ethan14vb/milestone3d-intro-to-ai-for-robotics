@@ -1,0 +1,105 @@
+[0.000000] (-) TimerEvent: {}
+[0.001996] (m3d) JobQueued: {'identifier': 'm3d', 'dependencies': OrderedDict()}
+[0.002157] (m3d) JobStarted: {'identifier': 'm3d'}
+[0.098514] (-) TimerEvent: {}
+[0.198951] (-) TimerEvent: {}
+[0.299296] (-) TimerEvent: {}
+[0.399537] (-) TimerEvent: {}
+[0.499863] (-) TimerEvent: {}
+[0.600102] (-) TimerEvent: {}
+[0.700357] (-) TimerEvent: {}
+[0.800679] (-) TimerEvent: {}
+[0.901123] (-) TimerEvent: {}
+[1.001484] (-) TimerEvent: {}
+[1.102005] (-) TimerEvent: {}
+[1.202397] (-) TimerEvent: {}
+[1.302716] (-) TimerEvent: {}
+[1.403066] (-) TimerEvent: {}
+[1.503382] (-) TimerEvent: {}
+[1.603642] (-) TimerEvent: {}
+[1.704002] (-) TimerEvent: {}
+[1.804383] (-) TimerEvent: {}
+[1.904718] (-) TimerEvent: {}
+[2.005298] (-) TimerEvent: {}
+[2.105717] (-) TimerEvent: {}
+[2.206094] (-) TimerEvent: {}
+[2.306747] (-) TimerEvent: {}
+[2.406993] (-) TimerEvent: {}
+[2.507277] (-) TimerEvent: {}
+[2.607690] (-) TimerEvent: {}
+[2.708099] (-) TimerEvent: {}
+[2.808427] (-) TimerEvent: {}
+[2.908764] (-) TimerEvent: {}
+[3.009058] (-) TimerEvent: {}
+[3.109350] (-) TimerEvent: {}
+[3.150783] (m3d) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/m3d', 'build', '--build-base', '/ws/build/m3d/build', 'install', '--record', '/ws/build/m3d/install.log', '--install-scripts', '$base/lib/m3d', '--single-version-externally-managed', 'install_data'], 'cwd': '/ws/src/m3d', 'env': {'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/jazzy/lib', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'HOSTNAME': '636e9a2f8271', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/ws/src/m3d', 'ROS_PYTHON_VERSION': '3', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'DEBIAN_FRONTEND': 'noninteractive', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/ws/build/m3d', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/ws/build/m3d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ws/install/m3d/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[3.209584] (-) TimerEvent: {}
+[3.309958] (-) TimerEvent: {}
+[3.410292] (-) TimerEvent: {}
+[3.510601] (-) TimerEvent: {}
+[3.610938] (-) TimerEvent: {}
+[3.711261] (-) TimerEvent: {}
+[3.811483] (-) TimerEvent: {}
+[3.911785] (-) TimerEvent: {}
+[4.012141] (-) TimerEvent: {}
+[4.112510] (-) TimerEvent: {}
+[4.129277] (m3d) StdoutLine: {'line': b'running egg_info\n'}
+[4.130901] (m3d) StdoutLine: {'line': b'creating ../../build/m3d/m3d.egg-info\n'}
+[4.210792] (m3d) StdoutLine: {'line': b'writing ../../build/m3d/m3d.egg-info/PKG-INFO\n'}
+[4.212141] (m3d) StdoutLine: {'line': b'writing dependency_links to ../../build/m3d/m3d.egg-info/dependency_links.txt\n'}
+[4.212625] (-) TimerEvent: {}
+[4.213212] (m3d) StdoutLine: {'line': b'writing entry points to ../../build/m3d/m3d.egg-info/entry_points.txt\n'}
+[4.215570] (m3d) StdoutLine: {'line': b'writing requirements to ../../build/m3d/m3d.egg-info/requires.txt\n'}
+[4.217044] (m3d) StdoutLine: {'line': b'writing top-level names to ../../build/m3d/m3d.egg-info/top_level.txt\n'}
+[4.217498] (m3d) StdoutLine: {'line': b"writing manifest file '../../build/m3d/m3d.egg-info/SOURCES.txt'\n"}
+[4.313019] (-) TimerEvent: {}
+[4.406442] (m3d) StdoutLine: {'line': b"reading manifest file '../../build/m3d/m3d.egg-info/SOURCES.txt'\n"}
+[4.408939] (m3d) StdoutLine: {'line': b"writing manifest file '../../build/m3d/m3d.egg-info/SOURCES.txt'\n"}
+[4.410650] (m3d) StdoutLine: {'line': b'running build\n'}
+[4.411036] (m3d) StdoutLine: {'line': b'running build_py\n'}
+[4.411359] (m3d) StdoutLine: {'line': b'creating /ws/build/m3d/build\n'}
+[4.412411] (m3d) StdoutLine: {'line': b'creating /ws/build/m3d/build/lib\n'}
+[4.413337] (-) TimerEvent: {}
+[4.413766] (m3d) StdoutLine: {'line': b'creating /ws/build/m3d/build/lib/m3d\n'}
+[4.416155] (m3d) StdoutLine: {'line': b'copying m3d/__init__.py -> /ws/build/m3d/build/lib/m3d\n'}
+[4.417666] (m3d) StdoutLine: {'line': b'copying m3d/mission.py -> /ws/build/m3d/build/lib/m3d\n'}
+[4.419715] (m3d) StdoutLine: {'line': b'running install\n'}
+[4.438916] (m3d) StdoutLine: {'line': b'running install_lib\n'}
+[4.513061] (m3d) StdoutLine: {'line': b'creating /ws/install/m3d/lib/python3.12/site-packages/m3d\n'}
+[4.513459] (-) TimerEvent: {}
+[4.515017] (m3d) StdoutLine: {'line': b'copying /ws/build/m3d/build/lib/m3d/__init__.py -> /ws/install/m3d/lib/python3.12/site-packages/m3d\n'}
+[4.515954] (m3d) StdoutLine: {'line': b'copying /ws/build/m3d/build/lib/m3d/mission.py -> /ws/install/m3d/lib/python3.12/site-packages/m3d\n'}
+[4.518323] (m3d) StdoutLine: {'line': b'byte-compiling /ws/install/m3d/lib/python3.12/site-packages/m3d/__init__.py to __init__.cpython-312.pyc\n'}
+[4.521135] (m3d) StdoutLine: {'line': b'byte-compiling /ws/install/m3d/lib/python3.12/site-packages/m3d/mission.py to mission.cpython-312.pyc\n'}
+[4.569125] (m3d) StdoutLine: {'line': b'running install_data\n'}
+[4.570075] (m3d) StdoutLine: {'line': b'creating /ws/install/m3d/share/ament_index\n'}
+[4.572599] (m3d) StdoutLine: {'line': b'creating /ws/install/m3d/share/ament_index/resource_index\n'}
+[4.575184] (m3d) StdoutLine: {'line': b'creating /ws/install/m3d/share/ament_index/resource_index/packages\n'}
+[4.576991] (m3d) StdoutLine: {'line': b'copying resource/m3d -> /ws/install/m3d/share/ament_index/resource_index/packages\n'}
+[4.578206] (m3d) StdoutLine: {'line': b'copying package.xml -> /ws/install/m3d/share/m3d\n'}
+[4.579466] (m3d) StdoutLine: {'line': b'creating /ws/install/m3d/share/m3d/provided\n'}
+[4.580475] (m3d) StdoutLine: {'line': b'copying provided/pomcp.py -> /ws/install/m3d/share/m3d/provided\n'}
+[4.588628] (m3d) StdoutLine: {'line': b'copying provided/room206.py -> /ws/install/m3d/share/m3d/provided\n'}
+[4.592247] (m3d) StdoutLine: {'line': b'copying provided/particle_filter.py -> /ws/install/m3d/share/m3d/provided\n'}
+[4.593419] (m3d) StdoutLine: {'line': b'creating /ws/install/m3d/share/m3d/worlds\n'}
+[4.595458] (m3d) StdoutLine: {'line': b'copying worlds/starts.csv -> /ws/install/m3d/share/m3d/worlds\n'}
+[4.596676] (m3d) StdoutLine: {'line': b'copying worlds/map206_labels.csv -> /ws/install/m3d/share/m3d/worlds\n'}
+[4.597909] (m3d) StdoutLine: {'line': b'copying worlds/site.yaml -> /ws/install/m3d/share/m3d/worlds\n'}
+[4.599335] (m3d) StdoutLine: {'line': b'copying worlds/map206.yaml -> /ws/install/m3d/share/m3d/worlds\n'}
+[4.600843] (m3d) StdoutLine: {'line': b'copying worlds/site_measured.yaml -> /ws/install/m3d/share/m3d/worlds\n'}
+[4.602359] (m3d) StdoutLine: {'line': b'running install_egg_info\n'}
+[4.613748] (-) TimerEvent: {}
+[4.683908] (m3d) StdoutLine: {'line': b'Copying ../../build/m3d/m3d.egg-info to /ws/install/m3d/lib/python3.12/site-packages/m3d-1.0.0-py3.12.egg-info\n'}
+[4.689355] (m3d) StdoutLine: {'line': b'running install_scripts\n'}
+[4.714064] (-) TimerEvent: {}
+[4.814481] (-) TimerEvent: {}
+[4.914944] (-) TimerEvent: {}
+[5.015351] (-) TimerEvent: {}
+[5.115845] (-) TimerEvent: {}
+[5.180930] (m3d) StdoutLine: {'line': b'Installing mission script to /ws/install/m3d/lib/m3d\n'}
+[5.184151] (m3d) StdoutLine: {'line': b"writing list of installed files to '/ws/build/m3d/install.log'\n"}
+[5.216048] (-) TimerEvent: {}
+[5.281594] (m3d) CommandEnded: {'returncode': 0}
+[5.316243] (-) TimerEvent: {}
+[5.338715] (m3d) JobEnded: {'identifier': 'm3d', 'rc': 0}
+[5.341445] (-) EventReactorShutdown: {}

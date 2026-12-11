@@ -1,0 +1,5 @@
+Metadata-Version: 2.1
+Name: m3d
+Version: 1.0.0
+Summary: Milestone 3D: reach the door of room 206 on the known map with a particle filter and POMCP
+License: MIT

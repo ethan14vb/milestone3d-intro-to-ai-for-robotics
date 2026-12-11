@@ -1,0 +1,47 @@
+[3.152s] Invoking command in '/ws/src/m3d': PYTHONPATH=/ws/build/m3d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ws/install/m3d/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/m3d build --build-base /ws/build/m3d/build install --record /ws/build/m3d/install.log --install-scripts $base/lib/m3d --single-version-externally-managed install_data
+[4.127s] running egg_info
+[4.129s] creating ../../build/m3d/m3d.egg-info
+[4.209s] writing ../../build/m3d/m3d.egg-info/PKG-INFO
+[4.210s] writing dependency_links to ../../build/m3d/m3d.egg-info/dependency_links.txt
+[4.211s] writing entry points to ../../build/m3d/m3d.egg-info/entry_points.txt
+[4.214s] writing requirements to ../../build/m3d/m3d.egg-info/requires.txt
+[4.215s] writing top-level names to ../../build/m3d/m3d.egg-info/top_level.txt
+[4.216s] writing manifest file '../../build/m3d/m3d.egg-info/SOURCES.txt'
+[4.405s] reading manifest file '../../build/m3d/m3d.egg-info/SOURCES.txt'
+[4.407s] writing manifest file '../../build/m3d/m3d.egg-info/SOURCES.txt'
+[4.409s] running build
+[4.409s] running build_py
+[4.410s] creating /ws/build/m3d/build
+[4.410s] creating /ws/build/m3d/build/lib
+[4.412s] creating /ws/build/m3d/build/lib/m3d
+[4.414s] copying m3d/__init__.py -> /ws/build/m3d/build/lib/m3d
+[4.416s] copying m3d/mission.py -> /ws/build/m3d/build/lib/m3d
+[4.418s] running install
+[4.437s] running install_lib
+[4.511s] creating /ws/install/m3d/lib/python3.12/site-packages/m3d
+[4.514s] copying /ws/build/m3d/build/lib/m3d/__init__.py -> /ws/install/m3d/lib/python3.12/site-packages/m3d
+[4.514s] copying /ws/build/m3d/build/lib/m3d/mission.py -> /ws/install/m3d/lib/python3.12/site-packages/m3d
+[4.517s] byte-compiling /ws/install/m3d/lib/python3.12/site-packages/m3d/__init__.py to __init__.cpython-312.pyc
+[4.519s] byte-compiling /ws/install/m3d/lib/python3.12/site-packages/m3d/mission.py to mission.cpython-312.pyc
+[4.568s] running install_data
+[4.568s] creating /ws/install/m3d/share/ament_index
+[4.571s] creating /ws/install/m3d/share/ament_index/resource_index
+[4.573s] creating /ws/install/m3d/share/ament_index/resource_index/packages
+[4.575s] copying resource/m3d -> /ws/install/m3d/share/ament_index/resource_index/packages
+[4.577s] copying package.xml -> /ws/install/m3d/share/m3d
+[4.578s] creating /ws/install/m3d/share/m3d/provided
+[4.579s] copying provided/pomcp.py -> /ws/install/m3d/share/m3d/provided
+[4.587s] copying provided/room206.py -> /ws/install/m3d/share/m3d/provided
+[4.591s] copying provided/particle_filter.py -> /ws/install/m3d/share/m3d/provided
+[4.592s] creating /ws/install/m3d/share/m3d/worlds
+[4.594s] copying worlds/starts.csv -> /ws/install/m3d/share/m3d/worlds
+[4.595s] copying worlds/map206_labels.csv -> /ws/install/m3d/share/m3d/worlds
+[4.596s] copying worlds/site.yaml -> /ws/install/m3d/share/m3d/worlds
+[4.598s] copying worlds/map206.yaml -> /ws/install/m3d/share/m3d/worlds
+[4.599s] copying worlds/site_measured.yaml -> /ws/install/m3d/share/m3d/worlds
+[4.600s] running install_egg_info
+[4.682s] Copying ../../build/m3d/m3d.egg-info to /ws/install/m3d/lib/python3.12/site-packages/m3d-1.0.0-py3.12.egg-info
+[4.688s] running install_scripts
+[5.179s] Installing mission script to /ws/install/m3d/lib/m3d
+[5.184s] writing list of installed files to '/ws/build/m3d/install.log'
+[5.280s] Invoked command in '/ws/src/m3d' returned '0': PYTHONPATH=/ws/build/m3d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/ws/install/m3d/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/m3d build --build-base /ws/build/m3d/build install --record /ws/build/m3d/install.log --install-scripts $base/lib/m3d --single-version-externally-managed install_data
