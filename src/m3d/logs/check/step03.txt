@@ -1,0 +1,22 @@
+===== 2026-12-06 21:46:59  ./step03.sh  =====
+step 40  true x =  8.94  estimate =  8.64  spread = 0.14  ESS = 1911.6
+before [0.458 9.081] 0.328
+range  [0.358 9.066] 0.308
+moved  [0.358 9.566] 0.309
+door  0.34 True 0.973
+===== 2026-12-07 14:24:34  ./step03.sh trial =====
+1 logs, 244 samples: median error 0.192 m, 90th percentile 0.470 m, error > 2 sd in 23.4% (calibrated: about 2%)
+  room206_v1_3.log: error > 2 sd in 23%, max error 0.56 m
+-> logs/check/belief_v1_3.png
+===== 2026-12-07 14:33:59  ./step03.sh  =====
+step 40  true x =  8.94  estimate =  8.64  spread = 0.14  ESS = 1911.6
+before [0.458 9.081] 0.328
+range  [0.358 9.066] 0.308
+moved  [0.358 9.566] 0.309
+door  0.34 True 0.973
+40 logs, 9601 samples: median error 0.132 m, 90th percentile 0.344 m, error > 2 sd in 4.6% (calibrated: about 2%)
+  room206_v3_3.log: error > 2 sd in 51%, max error 0.83 m
+  room206_v1_3.log: error > 2 sd in 22%, max error 0.55 m
+  room206_v1_7.log: error > 2 sd in 18%, max error 0.39 m
+  room206_v3_9.log: error > 2 sd in 17%, max error 0.41 m
+  room206_v3_7.log: error > 2 sd in 10%, max error 0.51 m

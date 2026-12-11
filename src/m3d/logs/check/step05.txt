@@ -1,0 +1,51 @@
+===== 2026-12-06 22:12:15  ./step05.sh one =====
+world         k  ok    err      t   dist bumps  result
+room206_v1    1 yes   0.05  249.4  20.68     2  STOP door
+success 1/1 = 100% (95% Wilson interval 21-100%)
+successful trials: median stop error 0.05 m, median time 249 s, mean bumps 2.0
+-> logs/sim_trials.png
+===== 2026-12-06 22:58:39  ./step05.sh  =====
+world         k  ok    err      t   dist bumps  result
+room206_v1    1 yes   0.05  249.4  20.68     2  STOP door
+room206_v0    0 yes   0.05  187.2  17.66     0  STOP door
+room206_v0    1 yes   0.06  193.3  17.39     0  STOP door
+room206_v0    2 yes   0.05  194.1  17.90     0  STOP door
+room206_v0    3 yes   0.05  200.2  17.64     0  STOP door
+room206_v0    4 yes   0.06  191.8  17.91     0  STOP door
+room206_v0    5 yes   0.05  201.4  17.69     0  STOP door
+room206_v0    6 yes   0.05  205.5  18.24     0  STOP door
+room206_v0    7 yes   0.07  192.3  17.43     0  STOP door
+room206_v0    8 yes   0.07  192.0  17.29     0  STOP door
+room206_v0    9 yes   0.06  197.9  17.95     0  STOP door
+room206_v1    0 yes   0.06  204.5  19.41    13  STOP door
+room206_v1    2 yes   0.05  201.4  19.06     8  STOP door
+room206_v1    3 yes   0.06  218.8  19.24     3  STOP door
+room206_v1    4 yes   0.16  219.3  18.62     2  STOP
+room206_v1    5 yes   0.06  209.4  19.32    10  STOP door
+room206_v1    6 yes   0.20  229.1  19.10     1  STOP
+room206_v1    8 yes   0.06  223.1  19.08     4  STOP door
+room206_v1    7 yes   0.05  249.6  20.95    14  STOP door
+room206_v2    0 yes   0.05  201.4  18.44     2  STOP door
+room206_v1    9 yes   0.06  209.4  18.66     4  STOP door
+room206_v2    2 yes   0.05  195.1  17.84     0  STOP door
+room206_v2    1 yes   0.06  254.5  20.99     1  STOP door
+room206_v2    3 yes   0.07  209.9  18.52     3  STOP door
+room206_v2    4 yes   0.05  343.5  25.83     0  STOP door
+room206_v2    5 yes   0.06  201.2  18.75     4  STOP door
+room206_v2    7 yes   0.05  210.1  18.30     0  STOP door
+room206_v2    8 yes   0.06  214.5  18.29     1  STOP door
+room206_v2    6  no   8.28  499.5  32.39     1  NO_RESULT
+room206_v3    0 yes   0.05  223.1  19.03     2  STOP door
+room206_v3    1 yes   0.05  194.3  18.03     0  STOP door
+room206_v2    9  no   8.76  501.8  31.63     0  NO_RESULT
+room206_v3    2 yes   0.06  209.1  19.07     7  STOP door
+room206_v3    4 yes   0.07  226.4  20.28    13  STOP door
+room206_v3    3  no   5.34  496.2  32.97    55  NO_RESULT
+room206_v3    5 yes   0.07  205.3  19.35    10  STOP door
+room206_v3    7 yes   0.06  219.3  19.59    13  STOP door
+room206_v3    6 yes   0.19  372.8  27.94     5  STOP
+room206_v3    8 yes   0.05  200.2  18.65     6  STOP door
+room206_v3    9 yes   0.06  261.4  21.69     4  STOP door
+success 37/40 = 92% (95% Wilson interval 80-97%)
+successful trials: median stop error 0.06 m, median time 209 s, mean bumps 3.6
+-> logs/sim_trials.png

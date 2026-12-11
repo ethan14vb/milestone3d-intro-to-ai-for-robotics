@@ -1,0 +1,6 @@
+===== 2026-12-10 22:38:24  ./step09.sh  =====
+./step09.sh: line 23: docker: command not found
+===== 2026-12-10 22:40:46  ./step09.sh  =====
+./step09.sh: line 23: docker: command not found
+===== 2026-12-10 22:47:46  ./step09.sh  =====
+./step09.sh: line 23: docker: command not found

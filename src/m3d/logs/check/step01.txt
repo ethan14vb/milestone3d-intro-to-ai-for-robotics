@@ -1,0 +1,28 @@
+===== 2026-12-06 21:45:22  ./step01.sh  =====
+/cmd_vel
+/hazard_detection
+/imu
+/ir_intensity
+/odom
+/sim_ground_truth_pose
+  frame_id: base_link
+    frame_id: ir_intensity_side_left
+  value: 15
+    frame_id: ir_intensity_left
+  value: 15
+    frame_id: ir_intensity_front_left
+  value: 79
+    frame_id: ir_intensity_front_center_left
+  value: 149
+    frame_id: ir_intensity_front_center_right
+  value: 72
+    frame_id: ir_intensity_front_right
+  value: 15
+    frame_id: ir_intensity_right
+  value: 15
+average rate: 35.709
+average rate: 36.599
+x: 0.26909092942278406
+y: 4.899999114627895
+z: -0.0044109270317600905
+---

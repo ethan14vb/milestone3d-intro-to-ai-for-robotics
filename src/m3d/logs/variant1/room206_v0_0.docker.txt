@@ -1,0 +1,1 @@
+{"world": "room206_v0", "k": "0", "result": "TIMEOUT", "success": 0, "stop_err": 4.42, "t": 599.8, "dist": 39.3, "bumps": 2, "p_door": "", "end_x": 0.28, "end_y": 6.244, "wall_s": 1759, "events": "EDGE left wall ended after 0.14 m | EDGE left wall ended after 0.09 m"}

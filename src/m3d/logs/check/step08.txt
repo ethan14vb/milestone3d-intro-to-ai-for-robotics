@@ -1,0 +1,8 @@
+===== 2026-12-10 15:33:42  ./step08.sh  =====
+Starting >>> m3d
+Finished <<< m3d [5.34s]
+
+Summary: 1 package finished [6.02s]
+m3d mission
+usage: mission [-h] [--map MAP] [--start START START START]
+               [--start-sigma START_SIGMA] [--door DOOR DOOR]

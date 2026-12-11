@@ -1,0 +1,154 @@
+===== 2026-12-06 21:57:56  ./step07.sh  =====
+usage: mission.py [-h] [--map MAP] [--start START START START]
+                  [--start-sigma START_SIGMA] [--door DOOR DOOR]
+                  [--north-wall NORTH_WALL] [--west-wall WEST_WALL]
+  Subscribers:
+    /clock: rosgraph_msgs/msg/Clock
+    /hazard_detection: irobot_create_msgs/msg/HazardDetectionVector
+    /imu: sensor_msgs/msg/Imu
+    /ir_intensity: irobot_create_msgs/msg/IrIntensityVector
+    /odom: nav_msgs/msg/Odometry
+  Publishers:
+    /cmd_vel: geometry_msgs/msg/Twist
+    /m3d/belief: nav_msgs/msg/OccupancyGrid
+    /m3d/status: std_msgs/msg/String
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+Node name: cmd_vel_bridge
+Node namespace: /
+Topic type: geometry_msgs/msg/TwistStamped
+Endpoint type: PUBLISHER
+Node name: m3d_mission
+Node namespace: /
+Topic type: geometry_msgs/msg/Twist
+Endpoint type: PUBLISHER
+Node name: motion_control
+Node namespace: /
+Topic type: geometry_msgs/msg/TwistStamped
+Endpoint type: SUBSCRIPTION
+===== 2026-12-09 18:57:19  ./step07.sh robot =====
+/parameter_events
+/rosout
+Unknown topic '/cmd_vel'
+WARNING: topic [/ir_intensity] does not appear to be published yet
+WARNING: topic [/odom] does not appear to be published yet
+WARNING: topic [/battery_state] does not appear to be published yet
+Could not determine the type for the passed topic
+WARNING: topic [/ir_intensity] does not appear to be published yet
+Could not determine the type for the passed topic
+===== 2026-12-09 19:00:23  ./step07.sh robot =====
+/battery_state
+/cliff_intensity
+/cmd_audio
+/cmd_lightring
+/cmd_vel
+/cmd_vel_stamped
+/dock_status
+/hazard_detection
+/imu
+/interface_buttons
+/ir_intensity
+/ir_opcode
+/kidnap_status
+/mobility_monitor/transition_event
+/mouse
+/odom
+/parameter_events
+/robot_state/transition_event
+/rosout
+/slip_status
+/static_transform/transition_event
+/stop_status
+/tf
+/tf_static
+/wheel_status
+/wheel_ticks
+/wheel_vels
+Type: geometry_msgs/msg/Twist
+Publisher count: 1
+Subscription count: 0
+	min: 0.000s max: 0.236s std dev: 0.03636s window: 298
+average rate: 59.163
+	min: 0.000s max: 0.236s std dev: 0.03305s window: 361
+	min: 0.000s max: 0.211s std dev: 0.03460s window: 125
+average rate: 20.031
+	min: 0.000s max: 0.211s std dev: 0.03860s window: 148
+header:
+  stamp:
+    sec: 1796858026
+    nanosec: 824205169
+  frame_id: ''
+voltage: 16.261999130249023
+temperature: 34.64999771118164
+current: -0.2930000126361847
+charge: 2.0390000343322754
+capacity: 2.0390000343322754
+design_capacity: 2.0390000343322754
+percentage: 1.0
+power_supply_status: 0
+power_supply_health: 0
+power_supply_technology: 0
+present: true
+cell_voltage: []
+cell_temperature: []
+location: ''
+serial_number: ''
+---
+header:
+  stamp:
+    sec: 1796858030
+    nanosec: 399375193
+  frame_id: base_link
+readings:
+- header:
+    stamp:
+      sec: 1796858030
+      nanosec: 399375193
+    frame_id: ir_intensity_side_left
+  value: 2
+- header:
+    stamp:
+      sec: 1796858030
+      nanosec: 399375193
+    frame_id: ir_intensity_left
+  value: 25
+- header:
+    stamp:
+      sec: 1796858030
+      nanosec: 399375193
+    frame_id: ir_intensity_front_left
+  value: 71
+- header:
+    stamp:
+      sec: 1796858030
+      nanosec: 399375193
+    frame_id: ir_intensity_front_center_left
+  value: 72
+- header:
+    stamp:
+      sec: 1796858030
+      nanosec: 399375193
+    frame_id: ir_intensity_front_center_right
+  value: 31
+- header:
+    stamp:
+      sec: 1796858030
+      nanosec: 399375193
+    frame_id: ir_intensity_front_right
+  value: 31
+- header:
+    stamp:
+      sec: 1796858030
+      nanosec: 399375193
+    frame_id: ir_intensity_right
+  value: 1
+---
+===== 2026-12-09 19:04:21  ./step07.sh robot =====
+/parameter_events
+/rosout
+Unknown topic '/cmd_vel'
+WARNING: topic [/ir_intensity] does not appear to be published yet
+===== 2026-12-09 19:05:07  ./step07.sh robot =====
+/parameter_events
+/rosout
+Unknown topic '/cmd_vel'
