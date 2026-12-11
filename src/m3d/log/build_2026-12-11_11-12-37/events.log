@@ -1,0 +1,99 @@
+[0.000000] (-) TimerEvent: {}
+[0.000660] (m3d) JobQueued: {'identifier': 'm3d', 'dependencies': OrderedDict()}
+[0.004216] (m3d) JobStarted: {'identifier': 'm3d'}
+[0.099033] (-) TimerEvent: {}
+[0.199901] (-) TimerEvent: {}
+[0.300537] (-) TimerEvent: {}
+[0.401227] (-) TimerEvent: {}
+[0.501917] (-) TimerEvent: {}
+[0.602808] (-) TimerEvent: {}
+[0.703664] (-) TimerEvent: {}
+[0.804948] (-) TimerEvent: {}
+[0.905721] (-) TimerEvent: {}
+[1.006578] (-) TimerEvent: {}
+[1.107556] (-) TimerEvent: {}
+[1.209086] (-) TimerEvent: {}
+[1.310987] (-) TimerEvent: {}
+[1.411960] (-) TimerEvent: {}
+[1.512813] (-) TimerEvent: {}
+[1.613471] (-) TimerEvent: {}
+[1.714194] (-) TimerEvent: {}
+[1.815195] (-) TimerEvent: {}
+[1.916345] (-) TimerEvent: {}
+[2.017662] (-) TimerEvent: {}
+[2.118730] (-) TimerEvent: {}
+[2.219648] (-) TimerEvent: {}
+[2.320741] (-) TimerEvent: {}
+[2.421523] (-) TimerEvent: {}
+[2.522696] (-) TimerEvent: {}
+[2.623602] (-) TimerEvent: {}
+[2.724664] (-) TimerEvent: {}
+[2.825699] (-) TimerEvent: {}
+[2.926601] (-) TimerEvent: {}
+[3.027456] (-) TimerEvent: {}
+[3.128154] (-) TimerEvent: {}
+[3.229132] (-) TimerEvent: {}
+[3.330062] (-) TimerEvent: {}
+[3.430826] (-) TimerEvent: {}
+[3.531886] (-) TimerEvent: {}
+[3.633013] (-) TimerEvent: {}
+[3.734017] (-) TimerEvent: {}
+[3.835140] (-) TimerEvent: {}
+[3.935973] (-) TimerEvent: {}
+[4.037063] (-) TimerEvent: {}
+[4.138171] (-) TimerEvent: {}
+[4.239205] (-) TimerEvent: {}
+[4.340243] (-) TimerEvent: {}
+[4.441119] (-) TimerEvent: {}
+[4.542554] (-) TimerEvent: {}
+[4.580040] (m3d) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', 'build/m3d', 'build', '--build-base', '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/build', 'install', '--record', '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/install.log', '--install-scripts', '$base/lib/m3d', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d', 'env': OrderedDict({'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/ros/jazzy/lib', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'MESA_D3D12_DEFAULT_ADAPTER_NAME': 'NVIDIA', 'USER': 'calvin', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'MOTD_SHOWN': 'update-motd', 'HOME': '/home/calvin', 'OLDPWD': '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/worlds', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/calvin/milestone3d-intro-to-ai-for-robotics/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'calvin', 'NAME': 'Calvin-Laptop', 'WSL_INTEROP': '/run/WSL/602_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files/WindowsApps/MicrosoftCorporationII.WindowsSubsystemForLinux_3.0.5.0_x64__8wekyb3d8bbwe:/mnt/c/Program Files/Meta Horizon/Support/oculus-runtime:/mnt/c/Program Files/Common Files/Oracle/Java/javapath:/mnt/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/mnt/c/Windows/system32:/mnt/c/Windows:/mnt/c/Windows/System32/Wbem:/mnt/c/Windows/System32/WindowsPowerShell/v1.0/:/mnt/c/Windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Git/cmd:/mnt/c/Program Files/nodejs/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files (x86)/ZeroTier/One/:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/WSL/:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/brian/AppData/Local/Programs/Python/Launcher/:/mnt/c/Users/brian/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/brian/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/brian/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/brian/AppData/Roaming/npm:/mnt/c/texlive/2025/bin/windows:/mnt/c/Users/brian/AppData/Local/Programs/DockerDesktop/resources/bin:/mnt/c/Users/brian/AppData/Local/Programs/Microsoft VS Code/bin/copilot-shim:/snap/bin', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/calvin/milestone3d-intro-to-ai-for-robotics/install/m3d:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GALLIUM_DRIVER': 'd3d12', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages:/home/calvin/milestone3d-intro-to-ai-for-robotics/install/m3d/lib/python3.12/site-packages:/opt/ros/jazzy/opt/gz_sim_vendor/lib/python:/opt/ros/jazzy/opt/sdformat_vendor/lib/python:/opt/ros/jazzy/opt/gz_transport_vendor/lib/python:/opt/ros/jazzy/opt/gz_msgs_vendor/lib/python:/opt/ros/jazzy/opt/gz_math_vendor/lib/python:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'WSLENV': ''}), 'shell': False}
+[4.643050] (-) TimerEvent: {}
+[4.744136] (-) TimerEvent: {}
+[4.845390] (-) TimerEvent: {}
+[4.946404] (-) TimerEvent: {}
+[5.047877] (-) TimerEvent: {}
+[5.149266] (-) TimerEvent: {}
+[5.250490] (-) TimerEvent: {}
+[5.351643] (-) TimerEvent: {}
+[5.452520] (-) TimerEvent: {}
+[5.553725] (-) TimerEvent: {}
+[5.654806] (-) TimerEvent: {}
+[5.698980] (m3d) StdoutLine: {'line': b'running egg_info\n'}
+[5.755141] (-) TimerEvent: {}
+[5.780216] (m3d) StdoutLine: {'line': b'writing build/m3d/m3d.egg-info/PKG-INFO\n'}
+[5.782186] (m3d) StdoutLine: {'line': b'writing dependency_links to build/m3d/m3d.egg-info/dependency_links.txt\n'}
+[5.783486] (m3d) StdoutLine: {'line': b'writing entry points to build/m3d/m3d.egg-info/entry_points.txt\n'}
+[5.784284] (m3d) StdoutLine: {'line': b'writing requirements to build/m3d/m3d.egg-info/requires.txt\n'}
+[5.785158] (m3d) StdoutLine: {'line': b'writing top-level names to build/m3d/m3d.egg-info/top_level.txt\n'}
+[5.855606] (-) TimerEvent: {}
+[5.954526] (m3d) StdoutLine: {'line': b"reading manifest file 'build/m3d/m3d.egg-info/SOURCES.txt'\n"}
+[5.955959] (-) TimerEvent: {}
+[5.958362] (m3d) StdoutLine: {'line': b"writing manifest file 'build/m3d/m3d.egg-info/SOURCES.txt'\n"}
+[5.959221] (m3d) StdoutLine: {'line': b'running build\n'}
+[5.959678] (m3d) StdoutLine: {'line': b'running build_py\n'}
+[5.963591] (m3d) StdoutLine: {'line': b'copying m3d/mission.py -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/build/lib/m3d\n'}
+[5.967249] (m3d) StdoutLine: {'line': b'running install\n'}
+[5.988715] (m3d) StdoutLine: {'line': b'running install_lib\n'}
+[6.056254] (-) TimerEvent: {}
+[6.072595] (m3d) StdoutLine: {'line': b'copying /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/build/lib/m3d/mission.py -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages/m3d\n'}
+[6.076266] (m3d) StdoutLine: {'line': b'byte-compiling /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages/m3d/mission.py to mission.cpython-312.pyc\n'}
+[6.116455] (m3d) StdoutLine: {'line': b'running install_data\n'}
+[6.122592] (m3d) StdoutLine: {'line': b'copying worlds/site_measured.yaml -> /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/share/m3d/worlds\n'}
+[6.124317] (m3d) StdoutLine: {'line': b'running install_egg_info\n'}
+[6.156560] (-) TimerEvent: {}
+[6.204696] (m3d) StdoutLine: {'line': b"removing '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages/m3d-1.0.0-py3.12.egg-info' (and everything under it)\n"}
+[6.207442] (m3d) StdoutLine: {'line': b'Copying build/m3d/m3d.egg-info to /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/python3.12/site-packages/m3d-1.0.0-py3.12.egg-info\n'}
+[6.214379] (m3d) StdoutLine: {'line': b'running install_scripts\n'}
+[6.256905] (-) TimerEvent: {}
+[6.357649] (-) TimerEvent: {}
+[6.458433] (-) TimerEvent: {}
+[6.559185] (-) TimerEvent: {}
+[6.659987] (-) TimerEvent: {}
+[6.760884] (-) TimerEvent: {}
+[6.793619] (m3d) StdoutLine: {'line': b'Installing mission script to /home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/install/m3d/lib/m3d\n'}
+[6.796230] (m3d) StdoutLine: {'line': b"writing list of installed files to '/home/calvin/milestone3d-intro-to-ai-for-robotics/src/m3d/build/m3d/install.log'\n"}
+[6.861372] (-) TimerEvent: {}
+[6.905706] (m3d) CommandEnded: {'returncode': 0}
+[6.961683] (-) TimerEvent: {}
+[7.014292] (m3d) JobEnded: {'identifier': 'm3d', 'rc': 0}
+[7.019524] (-) EventReactorShutdown: {}

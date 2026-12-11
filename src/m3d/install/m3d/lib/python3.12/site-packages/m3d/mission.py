@@ -222,6 +222,12 @@ BIAS0 = 0.045                  # rad, initial spread of the heading bias (IMU of
 # belief stayed pinned to the aisle's centerline while the robot drifted 0.4 m, and 27% of the logged errors exceeded
 # twice the belief's RMS radius (about 2% for a calibrated belief); tools/belief_check.py measures this.
 SIGMA_R = 0.03                 # m, side wall range: IR against the map (IR noise plus the grid's wall placement)
+# [team] augmented MCL (Thrun, Burgard, Fox, Probabilistic Robotics, 2005, Table 8.3): short- and long-term averages of
+# the measurement likelihood; when the short one falls below the long one, the evidence no longer fits the belief and a
+# share max(0, 1 - w_fast / w_slow) of the particles is redrawn around the mean (--aug-mcl, off by default)
+AUG_SLOW, AUG_FAST = 0.01, 0.2  # the averages' rates (alpha_slow << alpha_fast)
+AUG_MAX = 0.10                 # at most this share of the particles is redrawn per update
+AUG_SD = 0.5                   # m, spread of the redrawn particles around the mean
 FLOOR_R = 0.05                 # likelihood floor, for walls that are seen but not on the map (a cabinet moved)
 
 
@@ -333,8 +339,26 @@ class Localization:
             self.pf.predict((ds, self.theta))
 
     def correct(self, z, why):
+        s = None
+        if self.a.aug_mcl and z[0] in ('features', 'range'):
+            # [team] augmented MCL: the likelihood of z averaged over the belief, tracked per kind of evidence
+            w_avg = float(self.pf.w @ (self.flt.likelihood(self.pf.P, z) * self.flt.valid(self.pf.P)))
+            s = self.aug.setdefault(z[0], [w_avg, w_avg])
+            s[0] += AUG_SLOW * (w_avg - s[0])
+            s[1] += AUG_FAST * (w_avg - s[1])
         if not self.pf.update(z):
             self.log(f'RESET belief ({why})')
+        if s is not None and s[0] > 0:
+            share = min(AUG_MAX, max(0.0, 1.0 - s[1] / s[0]))
+            n = int(share * N_PART)
+            if n > 0:
+                x, y = self.mean()
+                k = self.rng.choice(N_PART, n, replace=False)
+                self.pf.P['x'][k] = x + AUG_SD * self.rng.standard_normal(n)
+                self.pf.P['y'][k] = y + AUG_SD * self.rng.standard_normal(n)
+                self.pf.w[k] = 1.0 / N_PART
+                self.pf.w /= self.pf.w.sum()
+                self.n_injected += n
 
     def correct_features(self, post):
         self.correct(('features', post, self.theta), 'features')
@@ -430,6 +454,7 @@ class Navigation:
 
     def plan(self):
         """POMCP from a.particles cells drawn from the filter (with the heading rounded to a compass direction)."""
+        self.expire_marks()
         t = time.time()
         k = self.pf.sample(self.a.particles)
         i, j = self.m.cells(self.pf.P['x'][k], self.pf.P['y'][k])
@@ -438,6 +463,19 @@ class Navigation:
         parts = [p for p in parts if p is not None] or [(int(i[0]), int(j[0]), h)]
         a, stats = self.planner.plan(parts)
         self.n_plans += 1
+        rev = None if self.prev_dir is None else (self.prev_dir + 2) % 4
+        if self.a.reverse_margin > 0 and a[0] == rev:
+            # [team] hysteresis: the planner reverses the last move; when another action that does not reverse it is
+            # within reverse_margin of its value (and was tried often enough to trust that value), keep going instead.
+            # Near-ties are decided by the tree's sampling noise, and alternating W1/E1 left the robot in place.
+            q_a = stats[a][1]
+            alt = [(b, q) for b, (nv, q) in stats.items() if b[0] != rev and nv >= 30]
+            if alt:
+                b, q_b = max(alt, key=lambda bq: bq[1])
+                if q_b >= q_a - self.a.reverse_margin:
+                    self.log(f'HOLD {"ENWS"[b[0]]}{b[1]} instead of {"ENWS"[a[0]]}{a[1]} ({q_b:.1f} vs {q_a:.1f})')
+                    a = b
+        self.prev_dir = a[0]
         x, y = self.mean()
         top = sorted(stats.items(), key=lambda kv: -kv[1][1])[:3]
         self.log(f'PLAN {"ENWS"[a[0]]}{a[1]} est=({x:.2f},{y:.2f}) P(doorway)={self.p_region():.2f} '
@@ -547,6 +585,10 @@ class Navigation:
         was hit (or ahead, for a front IR contact). Found obstacles never cut every route to the door: furniture in
         a lane leaves the lane passable, so a mark that leaves the door unreachable is evidence that an earlier mark
         was misplaced, and the oldest marks are dropped until a route exists."""
+        if self.a.mark_sd > 0 and self.spread() > self.a.mark_sd:
+            # [team] the belief is too wide to place the contact: a mark would likely land in the wrong cell
+            self.log(f'NOMARK the belief is too wide (sd {self.spread():.2f} > {self.a.mark_sd})')
+            return
         x, y = self.mean()
         a = self.theta + ({'F': 0.0, 'L': 0.8, 'R': -0.8}[self.zone] if bumped else 0.0)
         i, j = self.m.cell(x + (R_ROBOT + 0.08) * math.cos(a), y + (R_ROBOT + 0.08) * math.sin(a))
@@ -554,6 +596,7 @@ class Navigation:
             return
         self.extra[i, j] = True
         self.marks.append((i, j))
+        self.mark_t[(i, j)] = self.now()
         self.model.update(self.extra)
         self.log(f'OBSTACLE cell ({i},{j}) at ({self.m.center(i, j)[0]:.2f},{self.m.center(i, j)[1]:.2f})')
         while self.marks and not self.door_reachable():
@@ -561,6 +604,19 @@ class Navigation:
             self.extra[k] = False
             self.model.update(self.extra)
             self.log(f'UNMARK cell {k}: the door was unreachable')
+
+    def expire_marks(self):
+        """[team] --mark-ttl: a mark older than TTL seconds is dropped, so that a mark placed while the belief was
+        wrong cannot block the route for the rest of the trial; a real obstacle is found again by the next contact."""
+        if self.a.mark_ttl <= 0:
+            return
+        old = [c for c in self.marks if self.now() - self.mark_t.get(c, self.now()) > self.a.mark_ttl]
+        for c in old:
+            self.marks.remove(c)
+            self.extra[c] = False
+            self.log(f'EXPIRE cell {c}: older than {self.a.mark_ttl:.0f} s')
+        if old:
+            self.model.update(self.extra)
 
     def door_reachable(self):
         c = self.snap(*self.mode_cell(), 0)
@@ -628,7 +684,7 @@ class Navigation:
         self.stop()
         x, y = self.mean()
         self.log(f'{why} est=({x:.2f},{y:.2f}) P(doorway)={self.p_region():.2f} P(door net)={self.p_door_net} '
-                 f'plans={self.n_plans}')
+                 f'plans={self.n_plans}' + (f' injected={self.n_injected}' if self.a.aug_mcl else ''))
         self.done = True
 
 
@@ -689,6 +745,7 @@ class Mission(Node, Evidence, Localization, Navigation, Safety):
         self.door_ev, self.side_r, self.t_door = None, [], None
         self.done, self.t0, self.gt, self.n_plans = False, None, None, 0
         self.next_dump = 0.0
+        self.aug, self.n_injected, self.mark_t, self.prev_dir = {}, 0, {}, None    # [team] changes 3, 4 and 5
         self.door_c = tuple(a.door)
         self.init_particles(a)
         self.region = doorway(self.m, self.door_c, radius=0.25)     # the planner's goal cells
@@ -739,12 +796,23 @@ def arguments(argv=None):
     ap.add_argument('--debug-gt', action='store_true', help='simulation: log /sim_ground_truth_pose')
     ap.add_argument('--log-windows', action='store_true', help='print the evidence of every window (WIN lines)')
     ap.add_argument('--dump-particles', metavar='DIR', help='save the particles every 2 m driven (Step 3)')
+    # [team] our changes; every default is the reference's behavior
+    ap.add_argument('--q-along', type=float, default=Q_ALONG, help='motion noise, m per sqrt(m) (reference 0.02)')
+    ap.add_argument('--q-bias', type=float, default=Q_BIAS, help='heading-bias random walk, rad per sqrt(m) (0.008)')
+    ap.add_argument('--aug-mcl', action='store_true', help='augmented MCL: redraw particles when the evidence '
+                    'stops fitting the belief')
+    ap.add_argument('--reverse-margin', type=float, default=0.0,
+                    help='keep going instead of reversing when another action is within this value (0: off)')
+    ap.add_argument('--mark-sd', type=float, default=0.0,
+                    help='mark an obstacle only when the belief RMS radius is at most this (m; 0: always)')
+    ap.add_argument('--mark-ttl', type=float, default=0.0, help='drop obstacle marks older than this (s; 0: never)')
     return ap.parse_known_args(argv)
 
 
 def main():
-    global I_MIN
+    global I_MIN, Q_ALONG, Q_BIAS
     a, ros = arguments()
+    Q_ALONG, Q_BIAS = a.q_along, a.q_bias
     if a.calib:
         c = json.load(open(a.calib))
         CALIB.update({k: (v['I0'], v['s']) for k, v in c['sensors'].items()})
