@@ -5,7 +5,7 @@ door: {wall: west, y0: 10.20, y1: 11.10, width: 0.9, center: [-0.075, 10.65]}   
 alcove: {depth: 1.75, y0: 9.30, y1: 11.1}
 cabinet: {center: [8.0, 10.1], size: [0.6, 1.8], height: 0.75}
 start: [7.9, 8.9, 3.1416]   # south (left) side of the cabinet, 1 m from the east wall, facing west
-rows: {x: [2.1, 4.2, 6.3], tables_per_block: 3, wall_gap: 0.1}
+rows: {x: [2.1, 4.2, 6.3], tables_per_block: 2, wall_gap: 0.1}
 aisle: {y: 4.9, width: 1.0}   # east-west, the only crossing
 table: {'sx': 1.8, 'sy': 0.6, 'h': 0.72, 'leg': 0.04}   # sx: nominal; the length fits the block
 chair: {'s': 0.42, 'h': 0.45, 'back': 0.85, 'leg_r': 0.012}
